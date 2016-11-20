@@ -14,7 +14,8 @@ The most basic usage is:
 
     populator.Bind();
 
-    IEnumerable<SubjectClass> populatedCollection = subjectReference.Select(reference => reference.RecordObject).ToList();
+    IEnumerable<SubjectClass> populatedCollection = 
+        subjectReference.Select(reference => reference.RecordObject).ToList();
 
 Then so what you want with your populated collection.
 
@@ -23,7 +24,9 @@ Call Add as many time as you want before calling populator.Bind().
 
 To just create a single object:
 
-    RecordReference<SubjectClass> reference = populator.Add<SubjectClass>()    // No numeric argument to Add method
+    RecordReference<SubjectClass> reference = 
+        populator.Add<SubjectClass>()    // No numeric argument to Add method
+
     populator.Bind();
 
     SubjectClass subject = reference.RecordObject;
