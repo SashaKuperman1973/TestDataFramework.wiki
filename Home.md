@@ -17,7 +17,7 @@ The most basic usage is:
     IEnumerable<SubjectClass> populatedCollection = 
         subjectReferences.Select(reference => reference.RecordObject).ToList();
 
-Then do what you want with your populated collection. Only properties with a public getter and setter will be populated
+Then do what you want with your populated collection. Only properties with a public getter and setter will be populated, and only supported types.
 
 The argument to populator.Add<T>() is the number of elements that you want of that type in your collection.
 Call Add as many times as you want before calling populator.Bind().
