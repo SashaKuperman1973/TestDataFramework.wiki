@@ -19,7 +19,7 @@ The most basic usage is:
 
 Then so what you want with your populated collection.
 
-The argument to populator.Add<T>() is the number of elements that you want of that type in your result collection.
+The argument to populator.Add<T>() is the number of elements that you want of that type in your collection.
 Call Add as many time as you want before calling populator.Bind().
 
 To just create a single object:
