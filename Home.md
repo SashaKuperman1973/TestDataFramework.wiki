@@ -10,12 +10,12 @@ The most basic usage is:
 
     IPopulator populator = this.factory.CreateMemoryPopulator();
 
-    OperableList<SubjectClass> subjectReference = populator.Add<SubjectClass>(10);
+    OperableList<SubjectClass> subjectReferences = populator.Add<SubjectClass>(10);
 
     populator.Bind();
 
     IEnumerable<SubjectClass> populatedCollection = 
-        subjectReference.Select(reference => reference.RecordObject).ToList();
+        subjectReferences.Select(reference => reference.RecordObject).ToList();
 
 Then so what you want with your populated collection.
 
