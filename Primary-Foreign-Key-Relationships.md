@@ -30,6 +30,6 @@
       foreignReferenceSet.Select(reference => reference.RecordObject);
 
 After the call to Bind, you'll have "primary" with a random string for the key and a random integer for "SomeData",
-plus you'll have three (3) elements in "foreignSet" populated with random integers, but with each foreign key populated with the string value in primary.PrimaryKey.
+plus you'll have three (3) elements in "foreignSet" populated with random integer for "SomeData", but with each foreign key populated with the string value in primary.PrimaryKey.
 
     
