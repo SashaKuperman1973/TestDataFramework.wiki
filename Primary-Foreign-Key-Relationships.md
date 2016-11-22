@@ -30,6 +30,16 @@
       foreignReferenceSet.Select(reference => reference.RecordObject);
 
 After the call to Bind, you'll have "primary" with a random string for the key and a random integer for "SomeData",
-plus you'll have three (3) elements in "foreignSet" populated with random integers for "SomeData", but with each foreign key populated with the string value in primary.PrimaryKey.
+plus you'll have three (3) elements in "foreignSet" populated with random integers for "SomeData", but with each foreign key property populated with the string value in primary.PrimaryKey.
 
-    
+Composite keys and multiple primary key relationships per foreign key are supported.
+
+The relevant members of IPopulator are:
+
+    OperableList<T> Add<T>(int copies, params RecordReference[] primaryRecordReferences);
+
+    RecordReference<T> Add<T>(params RecordReference[] primaryRecordReferences);
+
+OperableList<T> is an IList<RecordObject<T>>.
+
+You can also use RecordReference.AddPrimaryRecordReference(params RecordReference[] primaryRecordReferences)
