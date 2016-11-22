@@ -1,4 +1,34 @@
+    public class PrimaryKeyTable
+    {
+      [PrimaryKey]
+      public string PrimaryKey { get; set; }
+
+      public int SomeData { get; set; }
+    }
+
+    public class ForeignKeyTable
+    {
+      [ForeignKey(typeof(PrimaryKeyTable), "PrimaryKey")]
+      public string ForeignKey { get; set; }
+
+      public int SomeData { get; set; }
+    }
+
     IPopulator populator = this.factory.CreateSqlClientPopulator(
       @"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;Integrated Security=SSPI;");
+
+    RecordReference<PrimaryTable> primaryReference = populator.Add<PrimaryKeyTable>();
+
+    OperableList<ForeignKeyTable> foreignReferenceSet = populator.Add<ForeignKeyTable>(3, primary);
+
+    populator.Bind();
+
+    PrimaryTable primary = primaryReference.RecordObject;
+
+    IEnumerable<ForeignKeyTable> foreignSet = 
+      foreignReferenceSet.Select(reference => reference.RecordObject);
+
+After the call to Bind, you'll have "primary" with a random string for the key and a random integer for "SomeData",
+plus you'll have three (3) elements in "foreignSet" populated with random integers, but with each foreign key populated with the string value in primary.PrimaryKey.
 
     
