@@ -40,6 +40,6 @@ The relevant members of IPopulator are:
 
     RecordReference<T> Add<T>(params RecordReference[] primaryRecordReferences);
 
-OperableList<T> is an IList<RecordObject<T>>.
+OperableList<<T>> is an IList<<RecordObject<<T>>>>.
 
 You can also use RecordReference.AddPrimaryRecordReference(params RecordReference[] primaryRecordReferences)
