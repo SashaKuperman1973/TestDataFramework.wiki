@@ -1,5 +1,7 @@
 This is a unit testing tool. It randomizes values in your classes automatically so you don't need to do data entry.
 
+> The wiki is currently being written. The topic "References" has the documentation from the previous release, which is still relevant.
+
 This tool includes the ability to write out objects to a database for tests which involve data access.
 
 Foreign/primary key relationships can be specified and are respected. Currently only SQL Server is supported, plus the option to generate in-memory objects only.
