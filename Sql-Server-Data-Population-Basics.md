@@ -40,7 +40,7 @@ A simple example; a primary record and two foreign key records:
           transaction scope if you don't want it to be committed}
       }
 	  
-See the section on programmatic attributes to keep the attriburte declarations out of your models if you want.
+See the section on programmatic attributes to keep the attribute declarations out of your models if you want.
 
 The Table, PrimaryKey and ForeignKey attributes work with Sql Server databases. The attributes are respected by the in-memory only populator also.
 Without the TableAttribute, the name of the class acts as the table name by default.
