@@ -47,19 +47,19 @@ Without the TableAttribute, the name of the class acts as the table name by defa
 
 TableAttribute constructor overloads:
 
-public TableAttribute(string catalogueName, string schema, string name)
-public TableAttribute(string schema, string name)
-public TableAttribute(string name)
+public TableAttribute(string catalogueName, string schema, string name)  
+public TableAttribute(string schema, string name)  
+public TableAttribute(string name)  
 
 ForeignKeyAttribute constructor overloads:
 
-public ForeignKeyAttribute(Type primaryTableType, string primaryKeyName)
-public ForeignKeyAttribute(string primaryTableName, string primaryKeyName)
-public ForeignKeyAttribute(string schema, string primaryTableName, string primaryKeyName)
+public ForeignKeyAttribute(Type primaryTableType, string primaryKeyName)  
+public ForeignKeyAttribute(string primaryTableName, string primaryKeyName)  
+public ForeignKeyAttribute(string schema, string primaryTableName, string primaryKeyName)  
 
 PrimaryKeyAttribute constructor:
 
-public PrimaryKeyAttribute(KeyTypeEnum keyType = KeyTypeEnum.Manual)
+public PrimaryKeyAttribute(KeyTypeEnum keyType = KeyTypeEnum.Manual)  
 
 The KeyTypeEnum:
 
