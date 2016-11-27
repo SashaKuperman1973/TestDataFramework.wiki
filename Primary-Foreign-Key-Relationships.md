@@ -14,24 +14,14 @@
       public int SomeData { get; set; }
     }
 
-    IPopulator populator = this.factory.CreateSqlClientPopulator(
-      @"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;Integrated Security=SSPI;");
+    IPopulator populator = this.factory.CreateMemoryPopulator();
 
     RecordReference<PrimaryTable> primaryReference = populator.Add<PrimaryKeyTable>();
 
     OperableList<ForeignKeyTable> foreignReferenceSet = 
       populator.Add<ForeignKeyTable>(3, primary);
 
-using (var transactionScope =
-          new TransactionScope(TransactionScopeOption.Required,
-              new TransactionOptions {IsolationLevel = IsolationLevel.ReadCommitted}))
-      {
-          populator.Bind();
-
-          // Typical use case: don't commit the transaction. So no transactionScope.Complete() statement.
-
-          {Call your DB data consuming test semantics within the transaction scope if you don't want it to be committed}
-      }
+    populator.Bind();
 
     PrimaryTable primary = primaryReference.RecordObject;
 
