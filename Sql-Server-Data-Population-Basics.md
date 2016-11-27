@@ -33,9 +33,11 @@ A simple example; a primary record and two foreign key records:
       {
           populator.Bind();
 
-          // Typical use case: don't commit the transaction. So no transactionScope.Complete() statement.
+          // Typical use case: don't commit the transaction. 
+          // So no transactionScope.Complete() statement.
 
-          {Call your DB data consuming test semantics within the transaction scope if you don't want it to be committed}
+          {Call your DB data consuming test semantics within the 
+          transaction scope if you don't want it to be committed}
       }
 	  
 See the section on programmatic attributes to keep the attriburte declarations out of your models if you want.
