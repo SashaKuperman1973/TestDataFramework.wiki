@@ -8,7 +8,7 @@
 
     public class ForeignKeyTable
     {
-      [ForeignKey(typeof(PrimaryKeyTable), "PrimaryKey")]
+      [ForeignKey(typeof(PrimaryKeyTable), nameof(PrimaryKeyTable.PrimaryKey))]
       public string ForeignKey { get; set; }
 
       public int SomeData { get; set; }
