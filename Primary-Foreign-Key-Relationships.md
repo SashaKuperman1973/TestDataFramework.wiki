@@ -22,7 +22,16 @@
     OperableList<ForeignKeyTable> foreignReferenceSet = 
       populator.Add<ForeignKeyTable>(3, primary);
 
-    populator.Bind();
+using (var transactionScope =
+          new TransactionScope(TransactionScopeOption.Required,
+              new TransactionOptions {IsolationLevel = IsolationLevel.ReadCommitted}))
+      {
+          populator.Bind();
+
+          // Typical use case: don't commit the transaction. So no transactionScope.Complete() statement.
+
+          {Call your DB data consuming test semantics within the transaction scope if you don't want it to be committed}
+      }
 
     PrimaryTable primary = primaryReference.RecordObject;
 
