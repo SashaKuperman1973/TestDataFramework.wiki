@@ -72,10 +72,8 @@ public enum KeyTypeEnum
 
 Auto means that the related primary key column in the database table is an auto-incremented identity with the primary key column value assigned by SQL Server.
 
-Manual and None do not mean that you have to assign to the column yourself, it means that this tool will assign a value for it and that the column in the database is not an auto-incremented identity.
+Manual does not mean that you have to assign to the column yourself, it means that this tool will assign a value for it and that the column in the database is not an auto-incremented identity.
 
-Manual adds primary key column values to each new row in an incremental fashion. Ie 3 willl follow 2 willl follow 1. 
+None means no value is assigned by the tool.
 
-None means values are completely random and can be any supported type.
-
-Manual and Auto primary keys can be any of the integral numeric types (not floating point) and strings.
+Auto primary keys can be any of the integral numeric types (not floating point) and strings.
