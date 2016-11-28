@@ -94,7 +94,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
 After the call to IPopulator.Bind() values will be populated and key relationships will be respected:
 
-foreignA -> primaryA[0] and primaryB[0]
+foreignA -> primaryA[0] and primaryB[0]  
 foreignB -> primaryA[1] and primaryB[1]
 
 foreignC -> primaryA[1] and primaryB[0]
