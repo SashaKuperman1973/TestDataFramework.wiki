@@ -76,4 +76,4 @@ Manual does not mean that you have to assign to the column yourself, it means th
 
 None means no value is assigned by the tool.
 
-Auto primary keys can be any of the integral numeric types (not floating point) and strings.
+Auto and Manual primary keys can be any of the integral numeric types (not floating point) and strings.
