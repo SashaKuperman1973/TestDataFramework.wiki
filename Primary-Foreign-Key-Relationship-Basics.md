@@ -101,4 +101,6 @@ foreignC -> primaryA[1] and primaryB[0]
 
 The examples above show:
 
-*Using the Add method to generate multiple records. Here two (2) records were specified.
+* Using the Add method to generate multiple records. Here two (2) records were specified.
+* Supplying multiple primary key records to satisfy foreign key relationships across more than one table.
+* The use of a composite key, specified in the structure of the Foreign-Primary classes.
