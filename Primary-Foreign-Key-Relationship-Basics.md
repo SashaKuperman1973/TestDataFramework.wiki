@@ -87,6 +87,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
                                                    primaryA[0], primaryB[0]);
 
 	OperableList<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
+
 	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(
                                                primaryA[1], primaryB[1]));
 
