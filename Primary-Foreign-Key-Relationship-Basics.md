@@ -83,12 +83,15 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 	OperableList<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
 	OperableList<PrimaryKeyTableB> primaryB = populator.Add<PrimaryKeyTableB>(2);
 
-	OperableList<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, primaryA[0], primaryB[0]);
+	OperableList<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, 
+                                                   primaryA[0], primaryB[0]);
 
 	OperableList<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
-	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(primaryA[1], primaryB[1]));
+	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(
+                                               primaryA[1], primaryB[1]));
 
-	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(primaryA[1], primaryB[0]);
+	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(
+                                                      primaryA[1], primaryB[0]);
 
 	populator.Bind();
 
