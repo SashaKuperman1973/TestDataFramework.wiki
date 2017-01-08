@@ -161,6 +161,6 @@ Decorator.cs:
 			   
 			   .AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
 					"ManualKeyPrimaryTable", "Key2"));
-		}
+			}
 		}
 	}
