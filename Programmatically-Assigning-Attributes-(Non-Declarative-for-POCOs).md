@@ -12,32 +12,33 @@ DECLARATIVE
 
 ManualKeyPrimaryTable.cs:
 
-`using System;
-using TestDataFramework;
+	using System;
+	using TestDataFramework;
 
-namespace Ding
-{
-  [Table("TestDataFramework", "dbo", "ManualKeyPrimaryTable")]
-  public class ManualKeyPrimaryTable
-  {
-    [StringLength(20)]
-    [PrimaryKey(PrimaryKeyAttribute.KeyTypeEnum.Manual)]
-    public string Key1 { get; set; }
+	namespace Ding
+	{
+	  [Table("TestDataFramework", "dbo", "ManualKeyPrimaryTable")]
+	  public class ManualKeyPrimaryTable
+	  {
+		[StringLength(20)]
+		[PrimaryKey(PrimaryKeyAttribute.KeyTypeEnum.Manual)]
+		public string Key1 { get; set; }
 
-    [PrimaryKey(PrimaryKeyAttribute.KeyTypeEnum.Manual)]
-    public int Key2 { get; set; }
+		[PrimaryKey(PrimaryKeyAttribute.KeyTypeEnum.Manual)]
+		public int Key2 { get; set; }
 
-    [StringLength(50)]
-    public string AString { get; set; }
+		[StringLength(50)]
+		public string AString { get; set; }
 
-    [Precision(2)]
-    public decimal ADecimal { get; set; }
+		[Precision(2)]
+		public decimal ADecimal { get; set; }
 
-    [Precision(3)]
-    public decimal AFloat { get; set; }
+		[Precision(3)]
+		public decimal AFloat { get; set; }
 
-  }
-}`
+	  }
+	}
+
 
 ManualKeyForeignTable.cs:
 
