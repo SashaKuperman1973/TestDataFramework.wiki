@@ -4,7 +4,7 @@ Attributes that are assigned programmatically are treated by this framework as i
 
 You can also mix and match programmatic attributes and declarative attributes (though I don't know why you would want to, this is a consequence of the design).
 
-I am also bundling a GUI tool that I derived from an SQL script I found online to generate code from database tables. I'm putting the executable in the nuget package folder for this project.
+I am also bundling a GUI tool that I derived from an SQL script I found online to generate code from database tables. I'm putting the executable in the nuget package folder for this project. The source code is available at https://github.com/SashaKuperman1973/TestDataCodeGenerator.
 
 Here is a comparison of the Declarative mode output and the POCO mode output of the GUI tool. The POCO mode output also serves as an example of how to manually code programmatic attribute assignments:
 
