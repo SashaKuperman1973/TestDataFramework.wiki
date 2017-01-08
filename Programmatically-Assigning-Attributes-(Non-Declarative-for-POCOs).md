@@ -14,6 +14,6 @@ ManualKeyPrimaryTable.cs:
 
 `
 test;
-
+`
 test;
 `
