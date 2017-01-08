@@ -2,14 +2,14 @@ For numeric types:
 
 	public MaxAttribute(long max)
 	
-	public MinAttribute(long max)
+	public MinAttribute(long min)
 	
 
 For DateTime types:
 	
 	public MaxAttribute(DateTime max)
 	
-	public MinAttribute(DateTime max)
+	public MinAttribute(DateTime min)
 	
 	public PastOrFutureAttribute(PastOrFuture pastOrFuture)
 
