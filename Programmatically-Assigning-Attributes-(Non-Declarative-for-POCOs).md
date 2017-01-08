@@ -8,7 +8,6 @@ I am also bundling a GUI tool that I derived from an SQL script I found online t
 
 Here is a comparison of the Declarative mode output and the POCO mode output of the GUI tool. The POCO mode output also serves as an example of how to manually code programmatic attribute assignments.
 
-
 DECLARATIVE
 
 ManualKeyPrimaryTable.cs:
