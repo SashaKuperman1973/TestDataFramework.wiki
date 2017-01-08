@@ -34,8 +34,8 @@ Primary-Foreign Key and Sql Server (see the related sections for usage):
 	PrimaryKeyAttribute
 
 	public ForeignKeyAttribute(Type primaryTableType, string primaryKeyName)
-        public ForeignKeyAttribute(string primaryTableName, string primaryKeyName)
-        public ForeignKeyAttribute(string schema, string primaryTableName, string primaryKeyName)
+	public ForeignKeyAttribute(string primaryTableName, string primaryKeyName)
+	public ForeignKeyAttribute(string schema, string primaryTableName, string primaryKeyName)
 
 	ColumnAttribute	
 	
