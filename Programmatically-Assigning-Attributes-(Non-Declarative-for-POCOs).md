@@ -129,21 +129,38 @@ Decorator.cs:
 		  {
 
 			 populator.DecorateType<ManualKeyPrimaryTable>()
-			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo", "ManualKeyPrimaryTable"))
+
+			 .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+				"ManualKeyPrimaryTable"))
+
 			   .AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
-			   .AddAttributeToMember(m => m.Key1, new PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
-			   .AddAttributeToMember(m => m.Key2, new PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+
+			   .AddAttributeToMember(m => m.Key1, new
+					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+					
+			   .AddAttributeToMember(m => m.Key2, new
+					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+			   
 			   .AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
 			   .AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
 			   .AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
 
 			 populator.DecorateType<ManualKeyForeignTable>()
-			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo", "ManualKeyForeignTable"))
-			   .AddAttributeToMember(m => m.UserId, new PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+					"ManualKeyForeignTable"))
+			   .AddAttributeToMember(m => m.UserId, new
+					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+					
 			   .AddAttributeToMember(m => m.ForeignKey1, new StringLengthAttribute(20))
-			   .AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", "ManualKeyPrimaryTable", "Key1"))
-			   .AddAttributeToMember(m => m.ForeignKey1, new PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
-			   .AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo", "ManualKeyPrimaryTable", "Key2"));
+			   
+			   .AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", 
+					"ManualKeyPrimaryTable", "Key1"))
+			   
+			   .AddAttributeToMember(m => m.ForeignKey1, new
+					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+			   
+			   .AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
+					"ManualKeyPrimaryTable", "Key2"));
 		}
 		}
 	}
