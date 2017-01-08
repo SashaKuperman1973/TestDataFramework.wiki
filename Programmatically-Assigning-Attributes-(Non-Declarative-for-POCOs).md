@@ -176,5 +176,3 @@ Since the generator only has database schema information with which to decorate 
 For example, a class with a TableAttribute takes precedence over a class with the same name but no TableAttribute, when searching for a matching primary key class. Here the idea is that something explicitly decorated is considered to be more likely intended to be used with this software.
 
 Note that it is possible to specify primary key classes in a strongly typed manner with the typeof operator when manually using the ForeignKeyAttribute with the appropriate constructor overload.
-
-See the source code for the details of the matching algorithm.
