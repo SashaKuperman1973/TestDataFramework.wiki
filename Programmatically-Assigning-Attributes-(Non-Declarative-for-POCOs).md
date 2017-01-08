@@ -12,8 +12,6 @@ DECLARATIVE
 
 ManualKeyPrimaryTable.cs:
 
-`
-test;
-`
-test;
-`
+
+`test;`
+`test;`
