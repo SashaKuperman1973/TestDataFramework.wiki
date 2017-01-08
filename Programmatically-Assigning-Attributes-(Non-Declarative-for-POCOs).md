@@ -12,8 +12,8 @@ DECLARATIVE
 
 ManualKeyPrimaryTable.cs:
 
-  ``using System;
-  ``using TestDataFramework;
+  `using System;
+  using TestDataFramework;`
 
   namespace Ding
   {
