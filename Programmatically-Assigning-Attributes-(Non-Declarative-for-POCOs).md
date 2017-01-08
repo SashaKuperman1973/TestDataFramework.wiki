@@ -130,7 +130,7 @@ Decorator.cs:
 
 			 populator.DecorateType<ManualKeyPrimaryTable>()
 
-			 .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 				"ManualKeyPrimaryTable"))
 
 			   .AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
@@ -148,6 +148,7 @@ Decorator.cs:
 			 populator.DecorateType<ManualKeyForeignTable>()
 			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 					"ManualKeyForeignTable"))
+
 			   .AddAttributeToMember(m => m.UserId, new
 					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 					
