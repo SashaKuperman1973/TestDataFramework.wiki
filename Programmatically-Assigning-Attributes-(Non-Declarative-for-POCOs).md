@@ -39,6 +39,7 @@ ManualKeyPrimaryTable.cs:
     }
   }
   
+  
 ManualKeyForeignTable.cs:
   
   using System;
