@@ -146,6 +146,7 @@ Decorator.cs:
 			   .AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
 
 			 populator.DecorateType<ManualKeyForeignTable>()
+
 			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 					"ManualKeyForeignTable"))
 
