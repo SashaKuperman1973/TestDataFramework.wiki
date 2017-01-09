@@ -66,6 +66,7 @@ A more advanced scenario:
 
 	Console.WriteLine("SubjectClass[0].IntegerWithMax: "
 		+ subjectReference[0].RecordObject.IntegerWithMax);
+
 	int i = 1;
 	foreignReference.ToList().ForEach(r => 
 		Console.WriteLine(i++ + ".\r\n" + r.RecordObject.ToString()));
