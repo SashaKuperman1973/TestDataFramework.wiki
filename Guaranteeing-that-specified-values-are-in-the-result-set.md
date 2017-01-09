@@ -73,29 +73,29 @@ A more advanced scenario:
 	OperableList<ForeignSubjectClass> foreignReference =
 		populator.Add<ForeignSubjectClass>(20, subjectReference[1])
 
-		.GuaranteeByPercentageOfTotal(new object[]
+		.GuaranteeByPercentageOfTotal(new Func<ForeignSubjectClass>[]
 		{
-                        () => new ForeignSubjectClass {SecondInteger = 777},
+                    () => new ForeignSubjectClass {SecondInteger = 777},
 
-                        () => new ForeignSubjectClass 
-                        {
-                             SecondInteger = subjectReference[1].RecordObject.IntegerWithMax
-                        },
+                    () => new ForeignSubjectClass 
+                          {
+                              SecondInteger = subjectReference[1].RecordObject.IntegerWithMax
+                          },
 
-                        () => new ForeignSubjectClass {SecondInteger = 999},
+                    () => new ForeignSubjectClass {SecondInteger = 999},
 		}, 50)
 
-			.GuaranteeByFixedQuantity(new object[]
-			{
-				new ForeignSubjectClass {SecondInteger = 111},
+                .GuaranteeByFixedQuantity(new Func<ForeignSubjectClass>[]
+                {
+                        () => new ForeignSubjectClass {SecondInteger = 111},
 
-				(Func<ForeignSubjectClass>)
-				(() => new ForeignSubjectClass {
-					SecondInteger = subjectReference[0].RecordObject.IntegerWithMax
-				}),
+                        () => new ForeignSubjectClass 
+                              {
+                                   SecondInteger = subjectReference[0].RecordObject.IntegerWithMax
+                              },
 
-				new ForeignSubjectClass {SecondInteger = 222},
-			}, 5);
+                        () => new ForeignSubjectClass {SecondInteger = 222},
+                    }, 5);
 
 	populator.Bind();
 
