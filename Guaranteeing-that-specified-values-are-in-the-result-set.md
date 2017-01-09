@@ -1,5 +1,7 @@
 A basic usage:
 
+GuaranteeByFixedQuantity
+
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 	OperableList<int> collectionOfInts = populator.Add<int>(10)
@@ -25,6 +27,42 @@ Sample output:
 	222
 	1213917979
 	111
+
+GuaranteeByPercentageOfTotal
+
+	IPopulator populator = this.factory.CreateMemoryPopulator();
+
+	OperableList<int> collectionOfInts = populator.Add<int>(10)
+
+		.GuaranteeByPercentageOfTotal(new object[]
+		{
+			111, 222, 333,
+		}, 30);
+
+	populator.Bind();
+
+	collectionOfInts.ToList().ForEach(i => Console.WriteLine(i.RecordObject));
+
+Sample output:
+
+	2061192071
+	569658772
+	867716929
+	111
+	798827600
+	333
+	1123101382
+	1666176275
+	1062724035
+	222
+
+The GuaranteeByFixedQuantity method above tries to populate at least 6 elements of the result collection with all the values from the collection passed into GuaranteeByFixedQuantity.
+
+The GuaranteeByPercentageOfTotal method above tries to populate approximately 30% of the result collection with all the values from the collection passed into GuaranteeByPercentageOfTotal.
+
+An exception will be thrown if all the Guarantee... methods cannot fit their values into the target collection at the requested frequency.
+
+The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods is an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
 
 A more advanced scenario:
 
@@ -71,16 +109,7 @@ A more advanced scenario:
 	foreignReference.ToList().ForEach(r => 
 		Console.WriteLine(i++ + ".\r\n" + r.RecordObject.ToString()));
 
-
 Note that referential integrity will be enforced on the foreign reference even though the object initializer does not consider the foreign key properties.
-
-The GuaranteeByPercentageOfTotal method above tries to populate approximately 50% of the result collection with all the values from the collection passed into GuaranteeByPercentageOfTotal.
-
-The GuaranteeByFixedQuantity method above tries to populate at least 5 elements of the result collection with all the values from the collection passed into GuaranteeByFixedQuantity.
-
-An exception will be thrown if all the Guarantee... methods cannot fit their values into the target collection at the requested frequency.
-
-The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods is an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
 
 Here is a sample output of the above code:
 
