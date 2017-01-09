@@ -1,3 +1,18 @@
+A basic usage:
+
+	IPopulator populator = this.factory.CreateMemoryPopulator();
+
+	OperableList<int> collectionOfInts = populator.Add<int>(10)
+
+		.GuaranteeByFixedQuantity(new object[]
+		{
+			111, 222, 333,
+		}, 6);
+
+	populator.Bind();
+
+	collectionOfInts.ToList().ForEach(i => Console.WriteLine(i.RecordObject));
+
 A more advanced scenario:
 
 	IPopulator populator = this.factory.CreateMemoryPopulator();
