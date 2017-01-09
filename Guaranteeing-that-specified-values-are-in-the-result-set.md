@@ -110,125 +110,126 @@ Note that referential integrity will be enforced on the foreign reference even t
 
 Here is a sample output of the above code:
 
-	SubjectClass[1].IntegerWithMax: 5
-	SubjectClass[0].IntegerWithMax: 18
+
+	SubjectClass[1].IntegerWithMax: 42
+	SubjectClass[0].IntegerWithMax: 28
 	1.
 	Key 			1
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	18
-
-	2.
-	Key 			19
-	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
 	SecondInteger 	999
 
-	3.
-	Key 			14
+	2.
+	Key 			2
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	1689403530
+
+	3.
+	Key 			3
+	ForeignIntKey 	2
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
 	SecondInteger 	777
 
 	4.
 	Key 			4
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	222
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	1571051064
 
 	5.
 	Key 			5
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	1447156515
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	999
 
 	6.
 	Key 			6
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	5
-
-	7.
-	Key 			13
-	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	111
-
-	8.
-	Key 			14
-	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
 	SecondInteger 	777
 
-	9.
-	Key 			19
+	7.
+	Key 			7
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	999
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	28
+
+	8.
+	Key 			8
+	ForeignIntKey 	2
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	111
+
+	9.
+	Key 			9
+	ForeignIntKey 	2
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	777
 
 	10.
 	Key 			10
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	1952091344
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	1127252039
 
 	11.
 	Key 			11
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	5
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	222
 
 	12.
-	Key 			14
+	Key 			12
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
 	SecondInteger 	777
 
 	13.
 	Key 			13
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	111
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	902528578
 
 	14.
 	Key 			14
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	777
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	111
 
 	15.
 	Key 			15
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	5
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	42
 
 	16.
 	Key 			16
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	18
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	999
 
 	17.
 	Key 			17
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	1251803996
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	28
 
 	18.
 	Key 			18
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	1897939560
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	42
 
 	19.
 	Key 			19
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	999
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	42
 
 	20.
 	Key 			20
 	ForeignIntKey 	2
-	ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
-	SecondInteger 	108907380
+	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
+	SecondInteger 	959474650
 
