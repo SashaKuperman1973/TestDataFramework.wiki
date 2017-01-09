@@ -14,7 +14,7 @@ Basic Usage:
 		.Set(obj => obj.AnInteger, 5)
 		.Set(obj => obj.AString, "Hello");
 
-The value input to Set can be a function as well. This is useful if you want previously populated values used later. Objects are populated in the order that their Add statements occur. So you can do this:
+The value input to Set can be a method (eg. a lambda method) as well. This is useful if you want previously populated values used later. Objects are populated in the order that their Add statements occur. So you can do this:
 
 	RecordReference<SubjectClassA> referenceA = populator.Add<SubjectClassA>()
 	RecordReference<SubjectClassB> referenceB = populator.Add<SubjectClassB>()
