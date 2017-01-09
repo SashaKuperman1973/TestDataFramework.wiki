@@ -1,3 +1,5 @@
+Usage:
+
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 	IList<RecordReference<SubjectClass>> subjectReference = populator.Add<SubjectClass>(2);
