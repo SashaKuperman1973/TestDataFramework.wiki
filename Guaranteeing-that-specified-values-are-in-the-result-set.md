@@ -13,6 +13,19 @@ A basic usage:
 
 	collectionOfInts.ToList().ForEach(i => Console.WriteLine(i.RecordObject));
 
+Sample output:
+
+	92537962
+	333
+	1789572397
+	831875554
+	111
+	222
+	333
+	222
+	1213917979
+	111
+
 A more advanced scenario:
 
 	IPopulator populator = this.factory.CreateMemoryPopulator();
