@@ -76,7 +76,12 @@ A more advanced scenario:
 		.GuaranteeByPercentageOfTotal(new object[]
 		{
                         () => new ForeignSubjectClass {SecondInteger = 777},
-                        () => new ForeignSubjectClass {SecondInteger = subjectReference[1].RecordObject.IntegerWithMax},
+
+                        () => new ForeignSubjectClass 
+                        {
+                             SecondInteger = subjectReference[1].RecordObject.IntegerWithMax
+                        },
+
                         () => new ForeignSubjectClass {SecondInteger = 999},
 		}, 50)
 
