@@ -62,8 +62,6 @@ The GuaranteeByPercentageOfTotal method above tries to populate approximately 30
 
 An exception will be thrown if all the Guarantee... methods cannot fit their values into the target collection at the requested frequency.
 
-The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods is an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
-
 A more advanced scenario:
 
 	IPopulator populator = this.factory.CreateMemoryPopulator();
@@ -109,7 +107,6 @@ A more advanced scenario:
 Note that referential integrity will be enforced on the foreign reference even though the object initializer does not consider the foreign key properties.
 
 Here is a sample output of the above code:
-
 
 	SubjectClass[1].IntegerWithMax: 42
 	SubjectClass[0].IntegerWithMax: 28
@@ -233,3 +230,12 @@ Here is a sample output of the above code:
 	ForeignGuidKey 	7f9e780c-a7be-4d1f-af63-45ee6529882f
 	SecondInteger 	959474650
 
+The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods can be an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
+
+Example:
+	OperableList<int> collectionOfInts = populator.Add<int>(10)
+
+		.GuaranteeByFixedQuantity(new object[]
+		{
+			111, 222, (Func<int>)(() => 333),
+		}, 6);
