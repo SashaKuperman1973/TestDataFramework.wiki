@@ -252,17 +252,23 @@ Example 2:
                     .GuaranteeByPercentageOfTotal(new object[]
                     {
                         new ForeignSubjectClass {SecondInteger = 777},
-                        (Func<ForeignSubjectClass>)
-                        (() => new ForeignSubjectClass {SecondInteger = subjectReference[1].RecordObject.IntegerWithMax}),
-                        new ForeignSubjectClass {SecondInteger = 999},
+                        
+						(Func<ForeignSubjectClass>)
+                        (() => new ForeignSubjectClass {SecondInteger = 
+							subjectReference[1].RecordObject.IntegerWithMax}),
+                        
+						new ForeignSubjectClass {SecondInteger = 999},
                     }, 50)
             
 					.GuaranteeByFixedQuantity(new object[]
                     {
                         new ForeignSubjectClass {SecondInteger = 111},
-                        (Func<ForeignSubjectClass>)
-                        (() => new ForeignSubjectClass {SecondInteger = subjectReference[0].RecordObject.IntegerWithMax}),
-                        new ForeignSubjectClass {SecondInteger = 222},
+                        
+						(Func<ForeignSubjectClass>)
+                        (() => new ForeignSubjectClass {SecondInteger = 
+							subjectReference[0].RecordObject.IntegerWithMax}),
+                        
+						new ForeignSubjectClass {SecondInteger = 222},
                     }, 5);
 
             populator.Bind();
@@ -276,3 +282,4 @@ Example 2:
 			int i = 1;
             foreignReference.ToList().ForEach(r => Console.WriteLine(i++ + ".\r\n" + 
 				r.RecordObject.ToString()));
+
