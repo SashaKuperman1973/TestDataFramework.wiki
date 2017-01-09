@@ -233,6 +233,7 @@ Here is a sample output of the above code:
 The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods can be an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
 
 Example:
+
 	OperableList<int> collectionOfInts = populator.Add<int>(10)
 
 		.GuaranteeByFixedQuantity(new object[]
