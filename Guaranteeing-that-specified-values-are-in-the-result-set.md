@@ -284,3 +284,129 @@ Example 2:
             foreignReference.ToList().ForEach(r => Console.WriteLine(i++ + ".\r\n" + 
 				r.RecordObject.ToString()));
 
+
+Output:
+
+
+	SubjectClass[1].IntegerWithMax: 43
+	SubjectClass[0].IntegerWithMax: 15
+	1.
+	Key 			1
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	2146700266
+
+	2.
+	Key 			2
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	15
+
+	3.
+	Key 			3
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	491192783
+
+	4.
+	Key 			4
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	429040400
+
+	5.
+	Key 			5
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	999
+
+	6.
+	Key 			6
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	222
+
+	7.
+	Key 			7
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	43
+
+	8.
+	Key 			8
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	1549167801
+
+	9.
+	Key 			5
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	999
+
+	10.
+	Key 			9
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	777
+
+	11.
+	Key 			10
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	111
+
+	12.
+	Key 			11
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	43
+
+	13.
+	Key 			12
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	43
+
+	14.
+	Key 			9
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	777
+
+	15.
+	Key 			9
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	777
+
+	16.
+	Key 			13
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	2126162075
+
+	17.
+	Key 			14
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	15
+
+	18.
+	Key 			10
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	111
+
+	19.
+	Key 			9
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	777
+
+	20.
+	Key 			5
+	ForeignIntKey 	2
+	ForeignGuidKey 	e16f0a0c-ce11-4997-8da4-6cd68531aada
+	SecondInteger 	999
+
