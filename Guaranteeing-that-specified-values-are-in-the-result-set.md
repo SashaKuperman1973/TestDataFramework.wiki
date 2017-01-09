@@ -61,10 +61,14 @@ A more advanced scenario:
 
 	populator.Bind();
 
-	Console.WriteLine("SubjectClass[1].IntegerWithMax: " + subjectReference[1].RecordObject.IntegerWithMax);
-	Console.WriteLine("SubjectClass[0].IntegerWithMax: " + subjectReference[0].RecordObject.IntegerWithMax);
+	Console.WriteLine("SubjectClass[1].IntegerWithMax: "
+		+ subjectReference[1].RecordObject.IntegerWithMax);
+
+	Console.WriteLine("SubjectClass[0].IntegerWithMax: "
+		+ subjectReference[0].RecordObject.IntegerWithMax);
 	int i = 1;
-	foreignReference.ToList().ForEach(r => Console.WriteLine(i++ + ".\r\n" + r.RecordObject.ToString()));
+	foreignReference.ToList().ForEach(r => 
+		Console.WriteLine(i++ + ".\r\n" + r.RecordObject.ToString()));
 
 
 Note that referential integrity will be enforced on the foreign reference even though the object initializer does not consider the foreign key properties.
