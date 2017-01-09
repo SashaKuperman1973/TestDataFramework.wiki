@@ -19,7 +19,7 @@ The value input to Set can be a function as well. This is useful if you want pre
 	RecordReference<SubjectClassA> referenceA = populator.Add<SubjectClassA>()
 	RecordReference<SubjectClassB> referenceB = populator.Add<SubjectClassB>()
 
-	referenceB.Set(obj.AnInteger, () => referenceA.AnotherInteger);
+	referenceB.Set(obj.AnotherInteger, () => referenceA.AnInteger);
 
 	...
 
@@ -28,5 +28,5 @@ The value input to Set can be a function as well. This is useful if you want pre
 	// Remember that the RecordObject property off of RecordReference
 	// holds the randomized value output.
 
-	// After the call to Bind, referenceB.RecordObject.AnInteger will be 
-	// set to the randomized value of referenceA.RecordObject.AnotherInteger
+	// After the call to Bind, referenceB.RecordObject.AnotherInteger will be 
+	// set to the randomized value of referenceA.RecordObject.AnInteger
