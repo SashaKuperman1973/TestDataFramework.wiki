@@ -1,4 +1,4 @@
-Usage:
+A more advanced scenario:
 
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
