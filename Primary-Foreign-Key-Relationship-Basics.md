@@ -19,7 +19,7 @@
     RecordReference<PrimaryTable> primaryReference = populator.Add<PrimaryKeyTable>();
 
     OperableList<ForeignKeyTable> foreignReferenceSet = 
-      populator.Add<ForeignKeyTable>(3, primary);
+      populator.Add<ForeignKeyTable>(3, primaryReference);
 
     populator.Bind();
 
