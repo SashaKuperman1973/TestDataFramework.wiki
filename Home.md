@@ -11,6 +11,10 @@ Using an uncommitted transaction scope makes it possible for data written to a d
 The most basic usage is:
     
     using TestDataFramework.Factories;
+    using TestDataFramework.Populator.Concrete;
+    using TestDataFramework.Populator.Interfaces;
+
+    ...
 
     IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
 
