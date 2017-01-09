@@ -23,9 +23,10 @@ The value input to Set can be a function as well. This is useful if you want pre
 
 	...
 
+	populator.Bind()
+
 	// Remember that the RecordObject property off of RecordReference
 	// holds the randomized value.
 
 	// After the call to Bind, referenceB.RecordObject.AnInteger will be 
 	// set to the randomized value of referenceA.RecordObject.AnotherInteger
-	populator.Bind()
