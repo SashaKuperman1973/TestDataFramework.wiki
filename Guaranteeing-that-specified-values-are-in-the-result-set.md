@@ -6,7 +6,7 @@ GuaranteeByFixedQuantity
 
 	OperableList<int> collectionOfInts = populator.Add<int>(10)
 
-		.GuaranteeByFixedQuantity(new object[]
+		.GuaranteeByFixedQuantity(new int[]
 		{
 			111, 222, 333,
 		}, 6);
@@ -34,7 +34,7 @@ GuaranteeByPercentageOfTotal
 
 	OperableList<int> collectionOfInts = populator.Add<int>(10)
 
-		.GuaranteeByPercentageOfTotal(new object[]
+		.GuaranteeByPercentageOfTotal(new int[]
 		{
 			111, 222, 333,
 		}, 30);
@@ -73,17 +73,12 @@ A more advanced scenario:
 	OperableList<ForeignSubjectClass> foreignReference =
 		populator.Add<ForeignSubjectClass>(20, subjectReference[1])
 
-			.GuaranteeByPercentageOfTotal(new object[]
-			{
-				new ForeignSubjectClass {SecondInteger = 777},
-
-				(Func<ForeignSubjectClass>)
-				(() => new ForeignSubjectClass {
-					SecondInteger = subjectReference[1].RecordObject.IntegerWithMax
-				}),
-
-				new ForeignSubjectClass {SecondInteger = 999},
-			}, 50)
+		.GuaranteeByPercentageOfTotal(new object[]
+		{
+                        () => new ForeignSubjectClass {SecondInteger = 777},
+                        () => new ForeignSubjectClass {SecondInteger = subjectReference[1].RecordObject.IntegerWithMax},
+                        () => new ForeignSubjectClass {SecondInteger = 999},
+		}, 50)
 
 			.GuaranteeByFixedQuantity(new object[]
 			{
