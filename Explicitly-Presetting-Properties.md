@@ -11,5 +11,5 @@ Basic Usage:
 	RecordReference<SubjectClass> reference = populator.Add<SubjectClass>()
 
 	reference
-		.Set(obj => obj.AnInteger, 5);
+		.Set(obj => obj.AnInteger, 5)
 		.Set(obj => obj.AString, "Hello");
