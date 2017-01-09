@@ -48,3 +48,129 @@ The GuaranteeByFixedQuantity method above tries to populate at least 5 elements 
 An exception will be thrown if all the Guarantee... methods cannot fit at least each of their values once into the target OperableList.
 
 The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods is an Object, in order to allow for methods to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection type.
+
+Here is a sample output of the above code:
+
+
+SubjectClass[1].IntegerWithMax: 5
+SubjectClass[0].IntegerWithMax: 18
+1.
+Key 			1
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	18
+
+2.
+Key 			19
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	999
+
+3.
+Key 			14
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	777
+
+4.
+Key 			4
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	222
+
+5.
+Key 			5
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	1447156515
+
+6.
+Key 			6
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	5
+
+7.
+Key 			13
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	111
+
+8.
+Key 			14
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	777
+
+9.
+Key 			19
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	999
+
+10.
+Key 			10
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	1952091344
+
+11.
+Key 			11
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	5
+
+12.
+Key 			14
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	777
+
+13.
+Key 			13
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	111
+
+14.
+Key 			14
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	777
+
+15.
+Key 			15
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	5
+
+16.
+Key 			16
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	18
+
+17.
+Key 			17
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	1251803996
+
+18.
+Key 			18
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	1897939560
+
+19.
+Key 			19
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	999
+
+20.
+Key 			20
+ForeignIntKey 	2
+ForeignGuidKey 	32155ad7-5f0a-4913-bebe-ca6c7ad5295f
+SecondInteger 	108907380
+
