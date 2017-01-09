@@ -18,4 +18,4 @@ Usage:
 
 	populator.Bind()
 
-A method (eg. a lambda method) can be used in place of the colection value input above. This has the same advantages as documented in [Explicitly Presetting Properties](Explicitly-Presetting-Properties)
+A method (eg. a lambda method) can be used in place of the collection value input above. This has the same advantages as documented in [Explicitly Presetting Properties](Explicitly-Presetting-Properties), namely that you can use the result random values from previous Add() statements in the current call to SetRange().
