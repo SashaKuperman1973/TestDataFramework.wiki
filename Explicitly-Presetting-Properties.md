@@ -13,3 +13,15 @@ Basic Usage:
 	reference
 		.Set(obj => obj.AnInteger, 5)
 		.Set(obj => obj.AString, "Hello");
+
+The value input to Set can be a function as well. This is useful if you want previously populated values used later. Objects are populated in the order that their Add statements occur. So you can do this:
+
+	RecordReference<SubjectClassA> referenceA = populator.Add<SubjectClassA>()
+	RecordReference<SubjectClassB> referenceB = populator.Add<SubjectClassB>()
+
+	referenceB.Set(obj.AnInteger, () => referenceA.AnotherInteger);
+
+	...
+
+	populator.Bind()	// After this referenceB.RecordObject.AnInteger will be set to the randomized value of
+				// referenceA.RecordObject.AnotherInteger
