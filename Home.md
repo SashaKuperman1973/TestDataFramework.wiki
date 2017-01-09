@@ -27,7 +27,7 @@ The most basic usage is:
 
 Then do what you want with your populated collection. Only properties with a public getter and setter will be populated, and only supported types.
 
-OperableList<T> is an IList<RecordReference<T>>.
+OperableList&lt;T&gt; is an IList&lt;RecordReference&lt;T&gt;&gt;.
 
 The argument to populator.Add<T>() is the number of elements that you want of that type in your collection.
 Call Add as many times as you want before calling populator.Bind().
