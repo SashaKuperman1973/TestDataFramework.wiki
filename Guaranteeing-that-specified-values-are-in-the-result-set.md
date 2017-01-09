@@ -56,9 +56,9 @@ Sample output:
 	1062724035
 	222
 
-The GuaranteeByFixedQuantity method above tries to populate at least 6 elements of the result collection with all the values from the collection passed into GuaranteeByFixedQuantity.
+The GuaranteeByFixedQuantity method above tries to populate at least 6 elements of the result collection with all the values from the collection passed into it.
 
-The GuaranteeByPercentageOfTotal method above tries to populate approximately 30% of the result collection with all the values from the collection passed into GuaranteeByPercentageOfTotal.
+The GuaranteeByPercentageOfTotal method above tries to populate approximately 30% of the result collection with all the values from the collection passed into it.
 
 An exception will be thrown if all the Guarantee... methods cannot fit their values into the target collection at the requested frequency.
 
