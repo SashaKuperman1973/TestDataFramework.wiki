@@ -232,7 +232,7 @@ Here is a sample output of the above code:
 
 The type of the collection to pass into the GuaranteeByPercentageOfTotal and GuaranteeByFixedQuantity methods can be an Object, in order to allow for methods (eg. a lambda method) to be mixed and matched with explicit values. An exception will be thrown if any of the resulting types don't evaluate to the OperableList collection's type.
 
-Example:
+Example 1:
 
 	OperableList<int> collectionOfInts = populator.Add<int>(10)
 
@@ -240,3 +240,39 @@ Example:
 		{
 			111, 222, (Func<int>)(() => 333),
 		}, 6);
+
+Example 2:
+
+            IPopulator populator = this.factory.CreateMemoryPopulator();
+
+            IList<RecordReference<SubjectClass>> subjectReference = populator.Add<SubjectClass>(2);
+            
+			OperableList<ForeignSubjectClass> foreignReference =
+                populator.Add<ForeignSubjectClass>(20, subjectReference[1])
+                    .GuaranteeByPercentageOfTotal(new object[]
+                    {
+                        new ForeignSubjectClass {SecondInteger = 777},
+                        (Func<ForeignSubjectClass>)
+                        (() => new ForeignSubjectClass {SecondInteger = subjectReference[1].RecordObject.IntegerWithMax}),
+                        new ForeignSubjectClass {SecondInteger = 999},
+                    }, 50)
+            
+					.GuaranteeByFixedQuantity(new object[]
+                    {
+                        new ForeignSubjectClass {SecondInteger = 111},
+                        (Func<ForeignSubjectClass>)
+                        (() => new ForeignSubjectClass {SecondInteger = subjectReference[0].RecordObject.IntegerWithMax}),
+                        new ForeignSubjectClass {SecondInteger = 222},
+                    }, 5);
+
+            populator.Bind();
+
+            Console.WriteLine("SubjectClass[1].IntegerWithMax: " + 
+				subjectReference[1].RecordObject.IntegerWithMax);
+            
+			Console.WriteLine("SubjectClass[0].IntegerWithMax: " + 
+				subjectReference[0].RecordObject.IntegerWithMax);
+            
+			int i = 1;
+            foreignReference.ToList().ForEach(r => Console.WriteLine(i++ + ".\r\n" + 
+				r.RecordObject.ToString()));
