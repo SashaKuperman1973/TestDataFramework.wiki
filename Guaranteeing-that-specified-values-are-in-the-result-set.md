@@ -245,7 +245,8 @@ Example 2:
 
             IPopulator populator = this.factory.CreateMemoryPopulator();
 
-            IList<RecordReference<SubjectClass>> subjectReference = populator.Add<SubjectClass>(2);
+            IList<RecordReference<SubjectClass>> subjectReference = 
+                        populator.Add<SubjectClass>(2);
             
 			OperableList<ForeignSubjectClass> foreignReference =
                 populator.Add<ForeignSubjectClass>(20, subjectReference[1])
