@@ -5,7 +5,7 @@ BE CAREFUL CALLING Make() AND BindAndMake() WITH AN SQL CLIENT POPULATOR AS THES
 
 These methods are more designed to work with the in-memory populator.
 
-Make will attempt to generate the current object being requested. It's easier to show this with an example:
+Make() will attempt to generate the current object being requested. It's easier to show this with an example:
 
     public class MyClass
     {
