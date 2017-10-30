@@ -10,7 +10,7 @@ Example:
         }
     }
 
-    IPopulator populator = this.factory.CreateMemoryPopulator();
+    IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
 
     populator.Extend(typeof(MyClass), type => new MyClass(new Dependency()));
 
