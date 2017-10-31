@@ -11,9 +11,7 @@ The most basic usage is:
     using TestDataFramework.Factories;
     using TestDataFramework.Populator.Concrete;
     using TestDataFramework.Populator.Interfaces;
-
     ...
-
     IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
 
     OperableList<SubjectClass> subjectReferences = populator.Add<SubjectClass>(10);
@@ -30,7 +28,7 @@ OperableList&lt;T&gt; is an IList&lt;RecordReference&lt;T&gt;&gt;.
 The argument to populator.Add<T>() is the number of elements that you want of that type in your collection.
 Call Add as many times as you want before calling populator.Bind().
 
-To just create a single object:
+To create a single object (per call to Add<T>())
 
     RecordReference<SubjectClass> reference = 
         populator.Add<SubjectClass>()    // No numeric argument to Add method
@@ -38,3 +36,11 @@ To just create a single object:
     populator.Bind();
 
     SubjectClass subject = reference.RecordObject;
+
+To get an object value quickly on the fly:
+
+   IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
+
+   SubjectClass subject populator.Add<SubjectClass>().Make()
+
+See the page "Just generating a value on the fly" for more details.
