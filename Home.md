@@ -39,8 +39,8 @@ To create a single object (per call to Add<T>())
 
 To get an object value quickly on the fly:
 
-   IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
+    IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
 
-   SubjectClass subject populator.Add<SubjectClass>().Make()
+    SubjectClass subject populator.Add<SubjectClass>().Make()
 
 See the page "Just generating a value on the fly" for more details.
