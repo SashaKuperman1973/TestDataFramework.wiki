@@ -54,4 +54,6 @@ After BindAndMake() on the last line, the RecordObject property of primaryRecord
 
 Variable 'foreign' will be populated along with foreign keys defined there that reference primary keys from primaryRecord.RecordObject.
 
-As stated above, these methods are more designed to work with the in-memory populator. I did not create them with database semantics in mind. Basically you'll be calling persistence semantics for one record at a time, or a set of OperableList<T> records at a time, in the case of Make(). For BindAndMake() it's the same as calling IPopulator.Bind() then retrieving the value for the target of BindAndMake().
+It is OK to pepper your population code with Make() or BindAndMake() calls in between calls to the Add<T> method. Just remember that objects requested via Add<T>, without a Make() will not be populated until you call IPopulator.Bind().
+
+As stated above, these methods are more designed to work with the in-memory populator. I did not create them with database semantics in mind. Basically for an Sql populator you'll be calling persistence semantics for one record at a time, or a set of OperableList<T> records at a time, in the case of Make(). For BindAndMake() it's the same as calling IPopulator.Bind() then retrieving the value for the target of BindAndMake().
