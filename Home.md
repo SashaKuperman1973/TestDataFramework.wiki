@@ -43,6 +43,8 @@ To get an object value quickly on the fly:
 
     SubjectClass subject populator.Add<SubjectClass>().Make()
 
-DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately. The above example uses the in-memory populator.
+The above example uses the in-memory populator.
+
+DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately.
 
 See the page "Just generating a value on the fly" for more details.
