@@ -8,7 +8,8 @@ To get an object value quickly on the fly:
 
     // Or
 
-    IEnumerable<SubjectClass> subjectSet = populator.Add<SubjectClass>(5).Make();  // Makes five objects
+    // Makes five objects
+    IEnumerable<SubjectClass> subjectSet = populator.Add<SubjectClass>(5).Make();
 
 The above example uses the in-memory populator.
 
