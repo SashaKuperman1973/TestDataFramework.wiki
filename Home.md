@@ -1,6 +1,20 @@
 This is a unit testing tool. It randomizes values in your classes automatically so you don't need to do data entry.
 
-This tool includes the ability to write out objects to a database for tests which involve data access.
+To get an object value quickly on the fly:
+
+    IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
+
+    SubjectClass subject = populator.Add<SubjectClass>().Make();
+
+    // Or
+
+    IEnumerable<SubjectClass> subjectSet = populator.Add<SubjectClass>(5).Make();  // Makes five objects
+
+The above example uses the in-memory populator.
+
+DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately.
+
+See the page "Just generating a value on the fly" for more details.This tool includes the ability to write out objects to a database for tests which involve data access.
 
 Foreign/primary key relationships can be specified and are respected. Currently only SQL Server is supported, plus the option to generate in-memory objects only.
 
@@ -36,15 +50,3 @@ To create a single object (per call to Add<T>())
     populator.Bind();
 
     SubjectClass subject = reference.RecordObject;
-
-To get an object value quickly on the fly:
-
-    IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
-
-    SubjectClass subject populator.Add<SubjectClass>().Make()
-
-The above example uses the in-memory populator.
-
-DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately.
-
-See the page "Just generating a value on the fly" for more details.
