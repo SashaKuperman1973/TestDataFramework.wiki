@@ -15,13 +15,15 @@ The above example uses the in-memory populator.
 
 DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately.
 
-See the page "Just generating a value on the fly" for more details.This tool includes the ability to write out objects to a database for tests which involve data access.
+See the page "Just generating a value on the fly" for more details.
+
+This tool includes the ability to write out objects to a database for tests which involve data access.
 
 Foreign/primary key relationships can be specified and are respected. Currently only SQL Server is supported, plus the option to generate in-memory objects only.
 
 Using an uncommitted transaction scope makes it possible for data written to a database to be temporary only. New implementations of the persistence layer can be created to support additional database systems or any other persistence medium.
 
-The most basic usage is:
+A basic usage is:
     
     using TestDataFramework.Factories;
     using TestDataFramework.Populator.Concrete;
@@ -34,7 +36,7 @@ The most basic usage is:
     populator.Bind();
 
     IEnumerable<SubjectClass> populatedCollection = 
-        subjectReferences.Select(reference => reference.RecordObject).ToList();
+        subjectReferences.Select(reference => reference.RecordObject);
 
 Then do what you want with your populated collection. Only properties with a public getter and setter will be populated, and only supported types.
 
