@@ -40,7 +40,7 @@ A simple example; a primary record and two foreign key records:
           transaction scope if you don't want it to be committed}
       }
 	  
-IMPORTANT: Primary/foreign relationships must be made with calls to RecordReference.AddPrimaryRecordReference method, if there are any such constrainsts in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
+IMPORTANT: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
 
 See the section on programmatic attributes to keep the attribute declarations out of your models if you want.
 
