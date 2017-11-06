@@ -22,10 +22,7 @@ A simple example; a primary record and two foreign key records:
 		@"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;Integrated Security=SSPI;");
 
 	var primaryRecordReference = populator.Add<PrimaryKeyTable>();
-	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2);
-	
-	foreignRecordReferences.ToList().ForEach(foreignRecordReference => 
-		foreignRecordReference.AddPrimaryRecordReference(primaryRecordReference));
+	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2, primaryRecordReference);
 	
     using (var transactionScope =
           new TransactionScope(TransactionScopeOption.Required,
@@ -40,7 +37,7 @@ A simple example; a primary record and two foreign key records:
           transaction scope if you don't want it to be committed}
       }
 	  
-IMPORTANT: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
+IMPORTANT: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to the RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
 
 See the section on programmatic attributes to keep the attribute declarations out of your models if you want.
 
