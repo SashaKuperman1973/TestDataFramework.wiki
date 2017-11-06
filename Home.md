@@ -1,5 +1,7 @@
 This is a unit testing tool. It randomizes values in your classes automatically so you don't need to do data entry.
 
+This tool includes the ability to write out objects to a database for tests which involve data access.
+
 To get an object value quickly on the fly:
 
     IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
@@ -17,13 +19,11 @@ DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unle
 
 See the page "Just generating a value on the fly" for more details.
 
-This tool includes the ability to write out objects to a database for tests which involve data access.
-
 Foreign/primary key relationships can be specified and are respected. Currently only SQL Server is supported, plus the option to generate in-memory objects only.
 
 Using an uncommitted transaction scope makes it possible for data written to a database to be temporary only. New implementations of the persistence layer can be created to support additional database systems or any other persistence medium.
 
-A basic usage is:
+Here's a basic usage of the in-memory populator:
     
     using TestDataFramework.Factories;
     using TestDataFramework.Populator.Concrete;
