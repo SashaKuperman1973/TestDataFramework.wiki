@@ -5,7 +5,8 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Make<Subject>(
 
 ### Populate a collection of 5 objects
 ```
-IEnumerable<Subject> subjectCollection = StaticPopulatorFactory.CreateMemoryPopulator().Make<Subject>(5);
+IEnumerable<Subject> subjectCollection = 
+                   StaticPopulatorFactory.CreateMemoryPopulator().Make<Subject>(5);
 ```
 
 The public read/write properties of the object graph for the Subject class will be populated with random data.
