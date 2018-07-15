@@ -10,7 +10,7 @@
         .Make();
 ```
 Instances of AnInteger for all ten elements of DeepBCollection will be set to 7.<br />
-DeepB, the element type of DeepBCollection, has a property DeepC which has a property of AnInteger, which is what's set.
+DeepB, the element type of DeepBCollection, has a property DeepC which has a property of AnInteger, which is set.
 
 ```
     public class Subject
