@@ -1,7 +1,7 @@
 ```
 Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
     .Add<Subject>()
-        .Set(m => m.AProperty.Text, "Hello")
+        .Set(m => m.DeepA.Text, "Hello")
         .Set(m => m.AnInteger, 777)
         .Make();
 
