@@ -18,4 +18,4 @@ Arrays are supported:
     }
 ```
 
-Complex types don't make sense for Sql Server database population and won't work with it since the related handlers are not written.
+Complex types won't work with Sql Server since the related handlers are not written.
