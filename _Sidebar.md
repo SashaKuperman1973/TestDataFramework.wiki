@@ -5,3 +5,5 @@
 [[Explicitly Presetting Properties]]
 
 [[Specifying a range of values to choose from]]
+
+[[Supported types]]
