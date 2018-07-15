@@ -1,11 +1,15 @@
 ```
 Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
-
-    .Add<Subject>().Set(m => m.AProperty.Text, "Hello").Make();
+    .Add<Subject>()
+        .Set(m => m.AProperty.Text, "Hello")
+        .Set(m => m.AnInteger, 777)
+        .Make();
 
 public class Subject
 {
     public Deep AProperty { get; set; }
+
+    public int AnInteger { get; set; }
 }
 
 public class Deep
