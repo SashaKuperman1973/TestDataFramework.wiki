@@ -22,5 +22,6 @@ The values can be lambdas too:
 
 ```
 Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
+
     .Add<Subject>().Set(m => m.DeepA.Text, () => "Hello").Make();
 ```
