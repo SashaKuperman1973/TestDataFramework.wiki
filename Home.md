@@ -7,7 +7,8 @@ Fastest way to get an object:
     Subject subject = StaticPopulatorFactory.CreateMemoryPopulator().Make<Subject>();
 
     // Or make five objects:
-    IEnumerable<Subject> subjectCollection = StaticPopulatorFactory.CreateMemoryPopulator().Make<SubjectClass>(5);
+    IEnumerable<Subject> subjectCollection = 
+        StaticPopulatorFactory.CreateMemoryPopulator().Make<SubjectClass>(5);
 
 The above example uses the in-memory populator.
 
