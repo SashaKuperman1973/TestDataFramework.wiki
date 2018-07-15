@@ -1,8 +1,8 @@
 ```
 Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
     .Add<Subject>()
-        .Set(m => m.DeepA.Text, "Hello")
-        .Set(m => m.AnInteger, 777)
+        .Set(subject => subject.DeepA.Text, "Hello")
+        .Set(subject => subject.AnInteger, 777)
         .Make();
 
 public class Subject
@@ -23,5 +23,5 @@ The values can be lambdas too:
 ```
 Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
-    .Add<Subject>().Set(m => m.DeepA.Text, () => "Hello").Make();
+    .Add<Subject>().Set(subject => subject.DeepA.Text, () => "Hello").Make();
 ```
