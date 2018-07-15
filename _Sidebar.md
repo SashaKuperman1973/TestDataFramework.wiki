@@ -1,9 +1,9 @@
 ### Basics
 
-[[Generating a single object or a collection]]
+[[NEW: Generating a single object or a collection]]
 
-[[Explicitly Presetting Properties]]
+[[NEW: Explicitly Presetting Properties]]
 
-[[Specifying a range of values to choose from]]
+[[NEW: Specifying an exclusive range of values to choose from]]
 
-[[Supported types]]
+[[NEW: Supported types]]
