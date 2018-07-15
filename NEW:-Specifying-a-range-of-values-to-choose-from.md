@@ -1,7 +1,10 @@
 ```
 Subject subject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>()
+
 	.SetRange(obj => obj.AnInteger, new int[] {2, 4, 6, 8})
+
 	.SetRange(obj => obj.AString, new string[] {"Yes", "No", () => "Maybe")
+
         .Make();
 ```
 
