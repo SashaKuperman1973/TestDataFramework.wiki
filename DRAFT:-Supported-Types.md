@@ -2,7 +2,7 @@ Currently the primitive types are supported (including nullables), plus strings,
 
 There are a couple of known types that the system will attempt to populate:
 
-KeyValuePair, IDictionary, Dictionary, IEnumerable, List, IList
+KeyValuePair<,>, IDictionary<,>, Dictionary<,>, IEnumerable<>, List<>, IList<>
 
 Arrays are supported:
 ```
