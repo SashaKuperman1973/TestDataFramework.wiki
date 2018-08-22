@@ -9,5 +9,12 @@
 
         .Make();
 ```
-Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7.
+Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7. All other properties will be set to random values.
 
+The default size of a collection when not explicitly set is 5 elements.
+Below, aSubject.DeepA.DeepBCollection will have 5 elements and all properties will be set to random values.
+```
+    Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
+
+        .Add<Subject>().Make();
+```
