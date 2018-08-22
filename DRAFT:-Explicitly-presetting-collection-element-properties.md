@@ -68,8 +68,10 @@ You can get to the root list with the `RootList` property (unless you are on the
 
 The `Root` property only exists when the root object is a representation of a single value and not a list, as in <br/>`RecordReference<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>()`.
 
-Call Make() on the `RecordReference<T>` to get a Subject instance.
+Call `Make()` on the `RecordReference<T>` to get a `Subject` instance.
 
 The root object can be a list, as in<br/>`OperableListEx<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>(10)`.
 
-Call Make() on the list object of T to get an instance of IEnumerable<Subject> with 10 elements.
+Call `Make()` on the list object of T (`OperableListEx<Subject>` above) to get an instance of `IEnumerable<Subject>` with 10 elements.
+
+There are several possible list object types. Their base class is `OperableListEx<T>`. This class derives from the older `OperableList<T>` for compile time backward compatibility.
