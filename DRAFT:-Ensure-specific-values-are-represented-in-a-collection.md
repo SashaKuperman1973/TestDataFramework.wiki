@@ -60,4 +60,4 @@ Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
 ```
 Two values are guaranteed to be one of "Hello" or "Goodbye", respectively, from index 2 to 11.
 Three values from index 12 to 19 are guaranteed to be one of "Greetings" or "Fairwell".
-Again, all requested values will be present in the given range at least once.
+All requested values will be present in the given range at least once.
