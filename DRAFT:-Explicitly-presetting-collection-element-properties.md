@@ -9,37 +9,6 @@
 
         .Make();
 ```
-Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7.<br />
-<br />
-DeepB, the element type of DeepBCollection, has a property DeepC, which has a property of AnInteger, which is set.
-<br />
-```
-    public class Subject
-    {
-        public DeepA DeepA { get; set; }
-
-        public string Text { get; set; }
-    }
-
-    public class DeepA
-    {
-        public string TextA { get; set; }
-
-        public List<DeepB> DeepBCollection { get; set; }
-    }
-
-    public class DeepB
-    {
-        public DeepC DeepC { get; set; }
-
-        public DateTime ADateTime { get; set; }
-    }
-
-    public class DeepC
-    {
-        public int AnInteger { get; set; }
-
-        public string ATextProperty { get; set; }
-    }
+Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7.
 ```
 
