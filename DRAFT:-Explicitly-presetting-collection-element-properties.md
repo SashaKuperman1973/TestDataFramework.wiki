@@ -1,3 +1,4 @@
+*Deep setting a property on a collection*
 ```
     Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
@@ -11,6 +12,7 @@
 ```
 Instances of `AnInteger` for all 10 elements of `DeepBCollection` will be set to 7. All other properties will be set to random values.
 
+*Default size of a collection*
 ```
     Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
