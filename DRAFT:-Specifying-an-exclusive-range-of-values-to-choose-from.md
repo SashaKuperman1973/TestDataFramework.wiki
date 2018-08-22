@@ -1,13 +1,11 @@
 ```
-Subject subject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>()
+ExclusiveRange subject = StaticPopulatorFactory.CreateMemoryPopulator().Add<ExclusiveRange>()
 
     .SetRange(obj => obj.AnInteger, new[] {2, 4, 6, 8})
 
     .SetRange(obj => obj.AString, new[] {"Yes", "No", "Maybe"})
 
-    .SetRange(obj => obj.AnotherString, new[] {() => "Yes", () => "No", () => "Maybe"})
-
-    .SetRange(obj => obj.YetAnotherString, new object[] {"Yes", "No", () => "Maybe"})
+    .SetRange(obj => obj.AnotherString, () => new [] {"Yes", "No", "Maybe"})
 
     .Make();
 ```
