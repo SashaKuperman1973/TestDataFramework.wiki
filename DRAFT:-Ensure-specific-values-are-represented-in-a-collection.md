@@ -26,4 +26,38 @@ The parameter for the fixed quantity is optional. If omitted then the number of 
 
 *Guarantee values - by percentage*
 ```
+Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
+
+    .Add<Subject>()
+
+    .SetList(s => s.DeepA.StringCollection, 25)
+
+    .GuaranteeByFixedQuantity(new[] { "Hello", "Goodbye" }, 20)
+
+    .Make();
 ```
+Twenty percent of the 25 elements of the `StringCollection` collection will be set to either "Hello" or "GoodBye", with each occurring at least once. There will be 5 of these values in the collection, randomly dispersed. The rest of the properties and subproperties of Subject will be set to random values.
+
+The percentage parameter is optional. The default is 10%.
+
+If there are too few elements to guarantee population up to the requested percentage or the default, an exception will be thrown.
+
+*Mixing fix quantity and percentage*
+```
+Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
+
+    .Add<Subject>()
+
+    .SetList(s => s.DeepA.StringCollection, 25)
+
+    .Skip(2).Take(10).GuaranteeByPercentageOfTotal(new[] { "Hello", "Goodbye" }, 20)
+
+    .ParentList
+
+    .Skip(12).Take(8).GuaranteeByFixedQuantity(new[] { "Greetings", "Fairwell" }, 3)
+
+    .Make();
+```
+Two values are guaranteed to be one of "Hello" or "Goodbye", respectively, from index 2 to 11.
+Three values from index 12 to 19 are guaranteed to be one of "Greetings" or "Fairwell".
+Again, all requested values will be present in the given range at least once.
