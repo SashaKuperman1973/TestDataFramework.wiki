@@ -65,15 +65,4 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 ```
 Property `AnInteger` will be set to 7 from `DeepBCollection` index 3 to 6 and will be set to 13 from index 10 to 12.
 
-*Root / Root List*<br/>
-You can get to the root list with the `RootList` property (unless you are on the root list) and you can get to the root object from a list with the `Root` property. 
-
-The `Root` property only exists when the root object is a representation of a single value and not a list, as in <br/>`RecordReference<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>()`.
-
-Call `Make()` on the `RecordReference<T>` to get a `Subject` instance.
-
-The root object can be a list, as in <br/> `OperableListEx<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>(10)`.
-
-Call `Make()` on the list object of T (`OperableListEx<Subject>` above) to get an instance of `IEnumerable<Subject>` with 10 elements.
-
-There are several possible list object types. Their base class is `OperableListEx<T>`. This class derives from the older `OperableList<T>` for compile time backward compatibility.
+Notice the ParentList property above. It takes the context back to the list before the `Take` and `Skip` calls, in this case the full `DeepBCollection` of size 20.
