@@ -10,5 +10,4 @@
         .Make();
 ```
 Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7.
-```
 
