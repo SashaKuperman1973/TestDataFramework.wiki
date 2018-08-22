@@ -9,7 +9,7 @@
 
         .Make();
 ```
-Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7. All other properties will be set to random values.
+Instances of `AnInteger` for all 10 elements of `DeepBCollection` will be set to 7. All other properties will be set to random values.
 
 ```
     Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
@@ -17,7 +17,7 @@ Instances of AnInteger for all 10 elements of DeepBCollection will be set to 7. 
         .Add<Subject>().Make();
 ```
 The default size of a collection when not explicitly set is 5 elements.<br/><br/>
-aSubject.DeepA.DeepBCollection will have 5 elements and all properties will be set to random values.
+`aSubject.DeepA.DeepBCollection` will have 5 elements and all properties will be set to random values.
 
 *Take and Skip:*
 ```
@@ -34,9 +34,9 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
     .Make();
 ```
 
-The size of DeepBCollection is explicitly set to 10 elements.
+The size of `DeepBCollection` is explicitly set to 10 elements.
 
-Elements of DeepBCollection from index 3 to 6 will have their subproperty DeepC.AnInteger set to 7.
+Elements of `DeepBCollection` from index 3 to 6 will have their subproperty `DeepC.AnInteger` set to 7.
 All other properties will be set to random values.
 
 *More than one range:*
@@ -61,7 +61,7 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
     .Make();
 ```
-Property AnInteger will be set to 7 from DeepBCollection index 3 to 6 and will be set to 13 from index 10 to 12.
+Property `AnInteger` will be set to 7 from `DeepBCollection` index 3 to 6 and will be set to 13 from index 10 to 12.
 
 *Root / Root List*<br/>
 You can get to the root list with the `RootList` property (unless you are on the root list) and you can get to the root object from a list with the `Root` property. 
