@@ -72,7 +72,7 @@ The `Root` property only exists when the root object is a representation of a si
 
 Call `Make()` on the `RecordReference<T>` to get a `Subject` instance.
 
-The root object can be a list, as in<br/>`OperableListEx<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>(10)`.
+The root object can be a list, as in <br/> `OperableListEx<Subject> aSubject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Subject>(10)`.
 
 Call `Make()` on the list object of T (`OperableListEx<Subject>` above) to get an instance of `IEnumerable<Subject>` with 10 elements.
 
