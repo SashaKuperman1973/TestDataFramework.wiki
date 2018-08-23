@@ -1,3 +1,4 @@
+*Basics:*
 ```
 Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
 
@@ -13,4 +14,10 @@ Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
 
     .Make();
 ```
+`StringCollection` will consist of 25 elements. 
 
+The first `Skip...Take` clause will result in a sublist. The `ParentList` property will return the list present after the `SetList` call again. Both `Skip...Take` clauses operate on the same initial list instance in this case.
+
+Five instances of "Hello" and "Goodbye" will be distributed randomly in the `StringCollection` from index 2 to index 11, both strings occurring at least once.
+
+Three instances of "Greetings" and "Fairwell" will be distributed randomly from index 12 to index 19, each string appearing at least once.
