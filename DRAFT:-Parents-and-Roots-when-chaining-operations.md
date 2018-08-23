@@ -24,7 +24,7 @@ Five instances of "Hello" and "Goodbye" will be distributed randomly in the `Str
 
 Three instances of "Greetings" and "Fairwell" will be distributed randomly from index 12 to index 19, each string appearing at least once.
 
-*ParentList and RootList:*
+*ParentList, RootList and Root:*
 ```
 Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
 
