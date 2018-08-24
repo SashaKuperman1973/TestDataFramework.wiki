@@ -25,4 +25,3 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
     .Add<Subject>().Set(subject => subject.DeepA.Text, () => "Hello").Make();
 ```
-`aSubject.DeepA.Text` will be set to "Hello".
