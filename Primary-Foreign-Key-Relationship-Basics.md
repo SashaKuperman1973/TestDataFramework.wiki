@@ -94,7 +94,8 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(
                                                       primaryA[1], primaryB[0]);
 
-	OperableListEx<ForeignKeyTable> foreignD = populator.Add<ForeignKeyTable>(2, primaryA[1], primaryB[0])
+	OperableListEx<ForeignKeyTable> foreignD = populator.Add<ForeignKeyTable>(2, 
+                                                   primaryA[1], primaryB[0]);
 
 	populator.Bind();
 ```
