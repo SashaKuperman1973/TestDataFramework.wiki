@@ -28,6 +28,7 @@
                   Integrated Security=SSPI;");
 
 	var primaryRecordReference = populator.Add<PrimaryKeyTable>();
+
 	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2,
                                                       primaryRecordReference);
 	
