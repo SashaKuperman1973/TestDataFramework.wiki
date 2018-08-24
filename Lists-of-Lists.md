@@ -52,3 +52,5 @@ This expression behaves like the previous example up to the last outer `Set` cal
 On the last outer `Set` call, a list of 2 elements of `deepCList` are selected from index 6 up to the last element at index 7. On that list, the `DeepDList`s on each of the two elements are selected and each set to a size of 3.
 
 The last of 3 `DeepD` elements on each of the two `deepC.DeepDList`s have their `Integer` property set to 7.
+
+Note: It is not currently possible to call `SelectListSet` directly on an object created with `SelectListSet` to get a third dimension. You can however call `SelectListSet` within a lambda expression of a `Set` method as shown in the last outer `Set` call above.
