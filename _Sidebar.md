@@ -10,9 +10,11 @@
 
 [[DRAFT: Supported types]]
 
+[[Property Constraint Attributes]]
+
 [[Primary and Foreign Key Relationship Basics]]
 
-[[Property Constraint Attributes]]
+[[Sql Server Data Population Basics]]
 
 ## Collections
 
