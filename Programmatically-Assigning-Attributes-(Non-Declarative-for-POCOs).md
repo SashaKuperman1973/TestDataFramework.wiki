@@ -1,8 +1,8 @@
 Your entities can be POCOs using programmatic assignment of "virtual" attributes to your classes and properties. 
 
-Attributes that are assigned programmatically are treated by this framework as if they were actually decorated on classes and properties. Note that this only applies to attribute types that are part of this tool. You can't just declare an unrelated attribute programatically with this product and have it recognized in a different code base.
+Attributes that are assigned programmatically are treated by this framework as if they were actually decorated on classes and properties.
 
-You can also mix and match programmatic attributes and declarative attributes (though I don't know why you would want to, this is a consequence of the design).
+You can mix programmatic attributes and declarative attributes, though it would not be a typical use case.
 
 I am also bundling a GUI tool that I derived from an SQL script I found online to generate code from database tables. I'm putting the executable in the nuget package folder for this project. The source code is available at https://github.com/SashaKuperman1973/TestDataCodeGenerator.
 
@@ -130,6 +130,8 @@ Decorator.cs:
 
 			 populator.DecorateType<ManualKeyPrimaryTable>()
 
+			   // Catalogue, schema and table name.
+			   // There are overloads with fewer parameters.
 			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 				"ManualKeyPrimaryTable"))
 
@@ -144,6 +146,7 @@ Decorator.cs:
 			   .AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
 			   .AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
 			   .AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
+
 
 			 populator.DecorateType<ManualKeyForeignTable>()
 
