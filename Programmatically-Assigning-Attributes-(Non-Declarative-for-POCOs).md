@@ -1,4 +1,4 @@
-Your entities can now be POCOs using programmatic assignment of "virtual" attributes to your classes and properties. 
+Your entities can be POCOs using programmatic assignment of "virtual" attributes to your classes and properties. 
 
 Attributes that are assigned programmatically are treated by this framework as if they were actually decorated on classes and properties. Note that this only applies to attribute types that are part of this tool. You can't just declare an unrelated attribute programatically with this product and have it recognized in a different code base.
 
