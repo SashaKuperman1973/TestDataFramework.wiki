@@ -1,3 +1,4 @@
+```
     public class PrimaryKeyTable
     {
       [PrimaryKey]
@@ -25,9 +26,8 @@
 
     PrimaryTable primary = primaryReference.RecordObject;
 
-    IEnumerable<ForeignKeyTable> foreignSet = 
-      foreignReferenceSet.Select(reference => reference.RecordObject);
-
+    IEnumerable<ForeignKeyTable> foreignSet = foreignReferenceSet.RecordObjects;
+```
 After the call to Bind, at the end of this snippet, you'll have "primary" with a random string for the key and a random integer for "SomeData",
 plus you'll have three (3) elements in "foreignSet" populated with random integers for "SomeData", but with each foreign key property populated with the string value in primary.PrimaryKey.
 
