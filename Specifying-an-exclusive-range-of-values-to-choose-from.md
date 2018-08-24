@@ -1,5 +1,6 @@
 ```
-ExclusiveRangeTest subject = StaticPopulatorFactory.CreateMemoryPopulator().Add<ExclusiveRangeTest>()
+ExclusiveRangeTest subject = StaticPopulatorFactory.CreateMemoryPopulator()
+                             .Add<ExclusiveRangeTest>()
 
     .SetRange(obj => obj.AnInteger, new[] {2, 4, 6, 8})
 
