@@ -12,6 +12,8 @@
 
 [[Primary and Foreign Key Relationship Basics]]
 
+[[Property Constraint Attributes]]
+
 ## Collections
 
 [[DRAFT: Explicitly presetting collection element properties]]
