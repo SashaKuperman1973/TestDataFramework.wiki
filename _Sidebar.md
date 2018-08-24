@@ -2,6 +2,8 @@
 
 [[DRAFT: Generating a single object or a collection]]
 
+[[Make and BindAndMake]]
+
 [[DRAFT: Explicitly Presetting Properties]]
 
 [[DRAFT: Specifying an exclusive range of values to choose from]]
