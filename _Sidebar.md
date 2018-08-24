@@ -20,6 +20,8 @@
 
 [[Sql Server Data Population Basics]]
 
+[[Programmatically Assigning Attributes (Non Declarative for POCOs)]]
+
 ## Collections
 
 [[Explicitly presetting collection element properties]]
