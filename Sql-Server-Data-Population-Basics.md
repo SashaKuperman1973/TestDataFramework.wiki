@@ -1,5 +1,5 @@
-A simple example; a primary record and two foreign key records:
-
+A simple example, a primary record and two foreign key records:
+```
 	[Table("MyCatalogue", "dbo", "Primary")]
 	public class PrimaryKeyTable
 	{
@@ -9,6 +9,7 @@ A simple example; a primary record and two foreign key records:
 	  public int SomeData { get; set; }
 	}
 	
+
 	[Table("Foreign")]
 	public class ForeignKeyTable
 	{
@@ -17,26 +18,29 @@ A simple example; a primary record and two foreign key records:
 
 	  public int SomeData { get; set; }
 	}
+```
 
+*Use the Sql Client Popualtor:*
+```
 	IPopulator populator = StaticPopulatorFactory.CreateSqlClientPopulator(
 		@"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;Integrated Security=SSPI;");
 
 	var primaryRecordReference = populator.Add<PrimaryKeyTable>();
 	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2, primaryRecordReference);
 	
-    using (var transactionScope =
+        using (var transactionScope =
           new TransactionScope(TransactionScopeOption.Required,
               new TransactionOptions {IsolationLevel = IsolationLevel.ReadCommitted}))
-      {
-          populator.Bind();
+          {
+              populator.Bind();
 
-          // Typical use case: don't commit the transaction. 
-          // So no transactionScope.Complete() statement.
+              // Typical use case: don't commit the transaction. 
+              // So no transactionScope.Complete() statement.
 
-          {Call tests that consume DB data within the 
-          transaction scope if you don't want it to be committed}
-      }
-	  
+              {Call tests that consume DB data within the 
+              transaction scope if you don't want it to be committed}
+          }
+```
 IMPORTANT: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to the RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
 
 See the section on programmatic attributes to keep the attribute declarations out of your models if you want.
