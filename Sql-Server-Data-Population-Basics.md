@@ -33,7 +33,7 @@ A simple example; a primary record and two foreign key records:
           // Typical use case: don't commit the transaction. 
           // So no transactionScope.Complete() statement.
 
-          {Call your DB data consuming test semantics within the 
+          {Call tests that consume DB data within the 
           transaction scope if you don't want it to be committed}
       }
 	  
