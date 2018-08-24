@@ -39,4 +39,4 @@ We randomly set 2 of the elements to "Foo" and "Bar", then set 40% = 4 of the el
 Next we call the `OperableList` property which changes the context back to the sublist of 10 elements.
 The `ParentList` call after that changes the context back to the initial `DeepBCollection` of 20 elements.
 
-Then the last 10 elements of have `DeepBCollection` have subproperty `DeepC.AnInteger` set to the value 7.
+Then the last 10 elements of `DeepBCollection` have subproperty `DeepC.AnInteger` set to the value 7.
