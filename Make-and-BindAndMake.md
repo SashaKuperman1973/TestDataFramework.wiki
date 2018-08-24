@@ -23,4 +23,5 @@ IEnumerable<Bar> barCollection = populator.Add<Bar>(5)
 `barCollection` will be populated, with all elements having property `Text` set to "Some text".
 
 However, `fooRecordReference` will not be populated. `fooRecordReference.RecordObject` will be null.
+
 `Make` only operates on the current object requested from the populator and its object graph.
