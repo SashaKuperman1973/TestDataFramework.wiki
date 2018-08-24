@@ -62,6 +62,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
       public int SomeDataOfA { get; set; }
     }
 
+
     public class PrimaryKeyTableB
     {
       [PrimaryKey]
@@ -69,6 +70,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
       public int SomeDataOfB { get; set; }
     }
+
 
     public class ForeignKeyTable
     {
@@ -91,7 +93,10 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 	OperableListEx<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
+
 	OperableListEx<PrimaryKeyTableB> primaryB = populator.Add<PrimaryKeyTableB>(2);
+
+
 
 	OperableListEx<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, 
                                                    primaryA[0], primaryB[0]);
