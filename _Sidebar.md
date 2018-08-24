@@ -12,6 +12,8 @@
 
 [[Supported types]]
 
+[[Adding a new type handler]]
+
 [[Property Constraint Attributes]]
 
 [[Primary and Foreign Key Relationship Basics]]
