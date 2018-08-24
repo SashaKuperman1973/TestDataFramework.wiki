@@ -45,7 +45,7 @@
               transaction scope if you don't want it to be committed}
           }
 ```
-IMPORTANT: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to the RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
+**IMPORTANT**: Primary/foreign relationships must be made by including primary key table reference(s) in the Add<T>() overloads or with calls to the RecordReference.AddPrimaryRecordReference method, if there are any such constraints in the target database. This is so the randomization algorithm can generate corresponding values and not break referential integrity.
 
 See the section on programmatic attributes to keep the attribute declarations out of your models if you want.
 
@@ -53,30 +53,30 @@ The Table, PrimaryKey and ForeignKey attributes work with Sql Server databases. 
 Without the TableAttribute, the name of the class acts as the table name by default.
 
 TableAttribute constructor overloads:
-
+```
 public TableAttribute(string catalogueName, string schema, string name)  
 public TableAttribute(string schema, string name)  
 public TableAttribute(string name)  
-
+```
 ForeignKeyAttribute constructor overloads:
-
+```
 public ForeignKeyAttribute(Type primaryTableType, string primaryKeyName)  
 public ForeignKeyAttribute(string primaryTableName, string primaryKeyName)  
 public ForeignKeyAttribute(string schema, string primaryTableName, string primaryKeyName)  
-
+```
 PrimaryKeyAttribute constructor:
-
+```
 public PrimaryKeyAttribute(KeyTypeEnum keyType = KeyTypeEnum.Manual)  
-
+```
 The KeyTypeEnum:
-
+```
 public enum KeyTypeEnum
 {
 	Auto,
 	Manual,
 	None,
 }
-
+```
 Auto means that the related primary key column in the database table is an auto-incremented identity with the primary key column value assigned by SQL Server.
 
 Manual does not mean that you have to assign to the column yourself, it means that this tool will assign a value for it and that the column in the database is not an auto-incremented identity.
