@@ -15,3 +15,5 @@
 [[DRAFT: Ensure specific values are represented in a collection]]
 
 [[DRAFT: Ensure specific values are represented in subproperties of a collection]]
+
+[[DRAFT: Parents and Roots when chaining operations]]
