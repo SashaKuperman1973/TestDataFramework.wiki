@@ -16,6 +16,14 @@ Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
 ```
 Four out of the 6 elements from index 2 to 7 of `StringCollection` will be set to either "Hello" or "GoodBye", with both "Hello" and "Goodbye" occurring at least once.
 
+**Note: The Guarantee methods are overloaded to also accept lambdas, and mixed values and lambdas, as in:**
+
+`.GuaranteeByFixedQuantity(new Func<string>[] { () => "Hello", () => "Goodbye" }, 4)`
+
+`.GuaranteeByFixedQuantity(new object[] { (Func<string>)(() => "Greetings"), "Fairwell"}, 3)`
+
+**You lose some type safety with these forms**
+
 Three of the 4 elements from 10 to 13 of `StringCollection` will be set to either "Greetings" or "Fairwell", with both "Greetings" and "Fairwell" occurring at least once.
 
 All other properties will be set to a random value.
