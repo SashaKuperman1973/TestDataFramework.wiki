@@ -26,4 +26,4 @@ We randomly set 2 of the `ATextProperty` element properties to "Foo" and "Bar", 
 Next we call the `OperableList` property which changes the context back to the sublist of 10 elements.
 The `ParentList` call after that changes the context back to the initial `DeepBCollection` of 20 elements.
 
-We skip the first 10 elements of the original `DeepBCollection` and set `DeepC.AnInteger` to 7 on the next three elements.
+We skip the first 10 elements of the original `DeepBCollection` and set `DeepC.AnInteger` to 7 on the next three.
