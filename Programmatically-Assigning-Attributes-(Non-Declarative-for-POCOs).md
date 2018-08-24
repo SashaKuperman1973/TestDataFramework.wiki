@@ -123,52 +123,52 @@ Decorator.cs:
 
 	namespace TestModel
 	{
-		public class Decorator
-		{
-		  public static void Decorate(IPopulator populator)
-		  {
+	  public class Decorator
+	  {
+             public static void Decorate(IPopulator populator)
+             {
 
-			 populator.DecorateType<ManualKeyPrimaryTable>()
+	        populator.DecorateType<ManualKeyPrimaryTable>()
 
-			   // Catalogue, schema and table name.
-			   // There are overloads with fewer parameters.
-			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+		// Catalogue, schema and table name.
+		// There are overloads with fewer parameters.
+		.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 				"ManualKeyPrimaryTable"))
 
-			   .AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
+		.AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
 
-			   .AddAttributeToMember(m => m.Key1, new
-					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+		.AddAttributeToMember(m => m.Key1, new
+				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 					
-			   .AddAttributeToMember(m => m.Key2, new
-					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+		.AddAttributeToMember(m => m.Key2, new
+				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 			   
-			   .AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
-			   .AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
-			   .AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
+		.AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
+		.AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
+		.AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
 
 
-			 populator.DecorateType<ManualKeyForeignTable>()
+		populator.DecorateType<ManualKeyForeignTable>()
 
-			   .AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
-					"ManualKeyForeignTable"))
+		.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+				"ManualKeyForeignTable"))
 
-			   .AddAttributeToMember(m => m.UserId, new
-					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+		.AddAttributeToMember(m => m.UserId, new
+				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 					
-			   .AddAttributeToMember(m => m.ForeignKey1, new StringLengthAttribute(20))
+		.AddAttributeToMember(m => m.ForeignKey1, new StringLengthAttribute(20))
 			   
-			   .AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", 
-					"ManualKeyPrimaryTable", "Key1"))
+		.AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", 
+				"ManualKeyPrimaryTable", "Key1"))
 			   
-			   .AddAttributeToMember(m => m.ForeignKey1, new
-					PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+		.AddAttributeToMember(m => m.ForeignKey1, new
+				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 			   
-			   .AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
+		.AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
 					"ManualKeyPrimaryTable", "Key2"));
-			}
-		}
 	}
+    }
+}
 
 Note that the arguments to the TableAttribute constructor are catalogue (database name), schema and table name. There are overloads with fewer parameters. Also note that adding a TableAttribute is optional. If omitted the table name will be the name of the class and a default schema may be in effect. The default schema is "dbo" for the Sql Server populator. It can be changed.
 
