@@ -8,14 +8,14 @@ I am also bundling a GUI tool that I derived from an SQL script I found online t
 
 Here is a comparison of the Declarative mode output and the POCO mode output of the GUI tool. The POCO mode output also serves as an example of how to manually code programmatic attribute assignments:
 
-DECLARATIVE
+**Declarative**
 
 ManualKeyPrimaryTable.cs:
 
 	using System;
 	using TestDataFramework;
 
-	namespace Ding
+	namespace Declarative
 	{
 	  [Table("TestDataFramework", "dbo", "ManualKeyPrimaryTable")]
 	  public class ManualKeyPrimaryTable
@@ -44,7 +44,7 @@ ManualKeyForeignTable.cs:
 	using System;
 	using TestDataFramework;
 
-	namespace Dong
+	namespace Declarative
 	{
 	  [Table("TestDataFramework", "dbo", "ManualKeyForeignTable")]
 	  public class ManualKeyForeignTable
@@ -67,14 +67,14 @@ ManualKeyForeignTable.cs:
 	  }
 	}
 
-PROGRAMMATIC (POCO)
+**Programmatic (POCO)**
 
 ManualKeyPrimaryTable.cs:
 
 	using System;
 	using TestDataFramework;
 
-	namespace Ding
+	namespace Programmatic
 	{
 	  public class ManualKeyPrimaryTable
 	  {
@@ -96,7 +96,7 @@ ManualKeyForeignTable.cs:
 	using System;
 	using TestDataFramework;
 
-	namespace Dong
+	namespace Programmatic
 	{
 	  public class ManualKeyForeignTable
 	  {
