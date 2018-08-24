@@ -93,28 +93,26 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 
-
+	// Primary key entities
 	OperableListEx<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
 
 	OperableListEx<PrimaryKeyTableB> primaryB = populator.Add<PrimaryKeyTableB>(2);
 
 
 
+	// Foreign key entities
 	OperableListEx<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, 
                                                    primaryA[0], primaryB[0]);
 
+
 	OperableListEx<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
-
-
 
 	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(
                                                primaryA[1], primaryB[1]));
 
-	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(
-                                                      primaryA[1], primaryB[0]);
 
-	OperableListEx<ForeignKeyTable> foreignD = populator.Add<ForeignKeyTable>(2, 
-                                                   primaryA[1], primaryB[0]);
+	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(
+                                                      primaryA[0], primaryB[1]);
 
 
 	populator.Bind();
@@ -126,12 +124,8 @@ foreignB -> primaryA[1] and primaryB[1]
 
 foreignC -> primaryA[1] and primaryB[0]
 
-foreignD[0] -> primaryA[1] and primaryB[0]<br/>
-foreignD[1] -> primaryA[1] and primaryB[0]
-
 The examples above show:
 
 * Using the Add method to generate multiple records. Here two (2) records were specified.
-* Using the Add method to generate multiple records and simultaneously associate them with primary key table records.
-* Supplying multiple primary key records to satisfy foreign key relationships across more than one table.
+* Two ways to supply multiple primary key records to satisfy foreign key relationships across more than one table.
 * The use of a composite key, specified in the structure of the Foreign-Primary classes.
