@@ -36,22 +36,32 @@ The result is a colleciton of 5 `DeepA` elements. Any properties not explicitly 
 IEnumerable<DeepA> result = populator.Add<DeepA>(5)
 
     .Skip(1).Take(2)
+
     .SelectListSet(deepA => deepA.DeepB.DeepCList, 8)
 
     .Set(deepCList => deepCList.Skip(2).Take(2).Set(deepC => deepC.DeepString, "I"))
 
     .Set(deepCList => deepCList.Skip(4).Take(2).Set(deepC => deepC.DeepString, "II"))
 
-    .Set(deepCList => deepCList.Skip(6).SelectListSet(deepC => deepC.DeepDList, 3)
+    .Set(deepCList => deepCList.Skip(6).SelectListSet(deepC => deepC.DeepDList, 3)  // Line of interest here
 
         .Set(deepDList => deepDList.Skip(2).Set(deepD => deepD.Integer, 7))
 
-    ).Make();
-```
-This expression behaves like the previous example up to the last outer `Set` call. 
+    )
 
-On the last outer `Set` call, a list of 2 elements of `deepCList` are selected from index 6 up to the last element at index 7. On that list, the `DeepDList`s on each of the two elements are selected and each set to a size of 3.
+    .ParentList
+    .ParentList
+
+    .Skip(3).Set(deepA => deepA.DeepB.String, "Some Text");
+
+    .Make();
+```
+This expression behaves like the previous example up to the outer `Set` call on the line of interest above.
+
+On the outer `Set` call of the line of interest, a list of 2 elements of `deepCList` are selected from index 6 up to the last element at index 7. On that list, the `DeepDList`s on each of the two elements are selected and each set to a size of 3.
 
 The last of 3 `DeepD` elements on each of the two `deepC.DeepDList`s have their `Integer` property set to 7.
 
-Note: It is not currently possible to call `SelectListSet` directly on an object created with `SelectListSet` to get a third dimension. You can however call `SelectListSet` within a lambda expression of a `Set` method as shown in the last outer `Set` call above.
+Two calls to `ParentList` takes the context back to the 5 element `DeepA` list. The first `ParentList` call would only take you back to the two-element list requested at the initial `Skip..Take` clause. Calling `
+
+**Note**: It is not currently possible to call `SelectListSet` directly on an object created with `SelectListSet` to get a third dimension. You can however call `SelectListSet` within a lambda expression of a `Set` method as shown in the last outer `Set` call above.
