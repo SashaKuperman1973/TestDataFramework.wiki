@@ -1,6 +1,6 @@
 ### Basics
 
-[[Home][Home Page]]
+[Home Page](Home)
 
 [[Generating a single object or a collection]]
 
