@@ -1,3 +1,5 @@
+Decorate properties with these attributes for more functionality:
+
 For numeric types:
 
 	public MaxAttribute(long max)
