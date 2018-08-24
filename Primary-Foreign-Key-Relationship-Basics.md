@@ -19,8 +19,7 @@
 
     RecordReference<PrimaryTable> primaryReference = populator.Add<PrimaryKeyTable>();
 
-    OperableList<ForeignKeyTable> foreignReferenceSet = 
-      populator.Add<ForeignKeyTable>(3, primaryReference);
+    OperableListEx<ForeignKeyTable> foreignReferenceSet = populator.Add<ForeignKeyTable>(3, primaryReference);
 
     populator.Bind();
 
@@ -28,8 +27,9 @@
 
     IEnumerable<ForeignKeyTable> foreignSet = foreignReferenceSet.RecordObjects;
 ```
-After the call to Bind, at the end of this snippet, you'll have "primary" with a random string for the key and a random integer for "SomeData",
-plus you'll have three (3) elements in "foreignSet" populated with random integers for "SomeData", but with each foreign key property populated with the string value in primary.PrimaryKey.
+After the call to Bind, at the end of this snippet, you'll have `primary` with a random string for the key and a random integer for `PrimaryKeyTable.SomeData`.
+
+You'll also have three (3) elements in `foreignSet` populated with random integers for `ForeignKeyTable.SomeData`, but with each `ForeignKeyTable.ForeignKey` property populated with the string value in `primary.PrimaryKey`.
 
 The relevant members of IPopulator are:
 
