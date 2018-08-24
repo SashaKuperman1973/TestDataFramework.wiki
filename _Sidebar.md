@@ -12,9 +12,9 @@
 
 [[Supported types]]
 
-[[Adding a new type handler]]
-
 [[Property Constraint Attributes]]
+
+[[Adding a new type handler]]
 
 [[Primary and Foreign Key Relationship Basics]]
 
