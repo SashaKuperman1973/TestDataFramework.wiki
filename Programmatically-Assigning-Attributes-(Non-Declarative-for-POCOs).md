@@ -121,8 +121,8 @@ Decorator.cs:
 	using Ding;
 	using Dong;
 
-	namespace TestModel
-     {
+        namespace TestModel
+        {
           public class Decorator
           {
              public static void Decorate(IPopulator populator)
