@@ -31,12 +31,12 @@ Two `DeepCList` elements starting from the third index will have their `DeepStri
 Two `DeepCList` elements starting from the fifth index will have their `DeepString" properties set to "II".
 The result is a colleciton of 5 `DeepA` elements. Any properties not explicitly set will have random values.
 
-```
 *More advanced:*
+```
 IEnumerable<DeepA> result = populator.Add<DeepA>(5)
 
     .Skip(1).Take(2)
-    .SelectListSet(deepA => deepA.DeepB.DeepCList, 7)
+    .SelectListSet(deepA => deepA.DeepB.DeepCList, 8)
 
     .Set(deepCList => deepCList.Skip(2).Take(2).Set(deepC => deepC.DeepString, "I"))
 
@@ -48,3 +48,7 @@ IEnumerable<DeepA> result = populator.Add<DeepA>(5)
     ).Make();
 ```
 This expression behaves like the previous example up to the last outer `Set` call. 
+
+On the last outer `Set` call, a list of 2 elements of `deepCList` are selected from index 6 up to the last element at index 7. On that list, the `DeepDList`s on each of the two elements are selected and each set to a size of 3.
+
+The last of 3 `DeepD` elements on each of the two `deepC.DeepDList`s have their `Integer` property set to 7.
