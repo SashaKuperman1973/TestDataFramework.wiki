@@ -105,7 +105,7 @@ foreignB -> primaryA[1] and primaryB[1]
 
 foreignC -> primaryA[1] and primaryB[0]
 
-foreignD[0] -> primaryA[1] and primaryB[0]
+foreignD[0] -> primaryA[1] and primaryB[0]<br/>
 foreignD[1] -> primaryA[1] and primaryB[0]
 
 The examples above show:
