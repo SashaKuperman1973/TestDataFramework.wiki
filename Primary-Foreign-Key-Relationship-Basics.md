@@ -44,7 +44,7 @@ You can also use `RecordReference.AddPrimaryRecordReference(params RecordReferen
 See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/TestDataFramework/wiki/Sql-Server-Data-Population-Basics) for more details on the primary and foreign key attributes.
 
 ### Composite keys and multiple primary key relationships per foreign record
-
+```
     public class PrimaryKeyTableA
     {
       [PrimaryKey]
@@ -80,13 +80,13 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
-	OperableList<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
-	OperableList<PrimaryKeyTableB> primaryB = populator.Add<PrimaryKeyTableB>(2);
+	OperableListEx<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
+	OperableListEx<PrimaryKeyTableB> primaryB = populator.Add<PrimaryKeyTableB>(2);
 
-	OperableList<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, 
+	OperableListEx<ForeignKeyTable> foreignA = populator.Add<ForeignKeyTable>(2, 
                                                    primaryA[0], primaryB[0]);
 
-	OperableList<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
+	OperableListEx<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
 
 	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(
                                                primaryA[1], primaryB[1]));
@@ -94,8 +94,10 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 	RecordReference<ForeignKeyTable> foreignC = populator.Add<ForeignKeyTable>(
                                                       primaryA[1], primaryB[0]);
 
-	populator.Bind();
+	OperableListEx<ForeignKeyTable> foreignD = populator.Add<ForeignKeyTable>(2, primaryA[1], primaryB[0])
 
+	populator.Bind();
+```
 After the call to IPopulator.Bind() values will be populated and key relationships will be respected:
 
 foreignA -> primaryA[0] and primaryB[0]  
@@ -103,8 +105,12 @@ foreignB -> primaryA[1] and primaryB[1]
 
 foreignC -> primaryA[1] and primaryB[0]
 
+foreignD[0] -> primaryA[1] and primaryB[0]
+foreignD[1] -> primaryA[1] and primaryB[0]
+
 The examples above show:
 
 * Using the Add method to generate multiple records. Here two (2) records were specified.
+* Using the Add method to generate multiple records and simultaneously associate them with primary key table records.
 * Supplying multiple primary key records to satisfy foreign key relationships across more than one table.
 * The use of a composite key, specified in the structure of the Foreign-Primary classes.
