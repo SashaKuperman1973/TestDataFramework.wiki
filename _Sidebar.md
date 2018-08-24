@@ -26,6 +26,4 @@
 
 [[Ensure specific values are represented in subproperties of a collection]]
 
-[[Specifying an exclusive range of values to choose from]]
-
 [[Parents and Roots when chaining operations]]
