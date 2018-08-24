@@ -21,6 +21,7 @@
 
     OperableListEx<ForeignKeyTable> foreignReferenceSet = populator.Add<ForeignKeyTable>(3, primaryReference);
 
+
     populator.Bind();
 
     PrimaryTable primary = primaryReference.RecordObject;
