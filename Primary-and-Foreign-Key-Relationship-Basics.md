@@ -79,9 +79,9 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
       public int SomeData { get; set; }
     }
+```
 
-
-
+```
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 	OperableListEx<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
