@@ -15,6 +15,8 @@
       public int SomeData { get; set; }
     }
 
+
+
     IPopulator populator = StaticPopulatorFactory.CreateMemoryPopulator();
 
     RecordReference<PrimaryTable> primaryReference = populator.Add<PrimaryKeyTable>();
