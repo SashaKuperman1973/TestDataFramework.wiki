@@ -24,10 +24,12 @@
 *Use the Sql Client Popualtor:*
 ```
 	IPopulator populator = StaticPopulatorFactory.CreateSqlClientPopulator(
-		@"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;Integrated Security=SSPI;");
+		@"Data Source=.\SqlExpress;Initial Catalog=TestDataFramework;
+                  Integrated Security=SSPI;");
 
 	var primaryRecordReference = populator.Add<PrimaryKeyTable>();
-	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2, primaryRecordReference);
+	var foreignRecordReferences = populator.Add<ForeignKeyTable>(2,
+                                                      primaryRecordReference);
 	
         using (var transactionScope =
           new TransactionScope(TransactionScopeOption.Required,
