@@ -122,12 +122,11 @@ Decorator.cs:
 	using Dong;
 
 	namespace TestModel
-	{
-	  public class Decorator
-	  {
+        {
+          public class Decorator
+          {
              public static void Decorate(IPopulator populator)
              {
-
 	        populator.DecorateType<ManualKeyPrimaryTable>()
 
 		// Catalogue, schema and table name.
