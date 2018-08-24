@@ -46,6 +46,8 @@ You can also use `RecordReference.AddPrimaryRecordReference(params RecordReferen
 See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/TestDataFramework/wiki/Sql-Server-Data-Population-Basics) for more details on the primary and foreign key attributes.
 
 ### Composite keys and multiple primary key relationships per foreign record
+
+*Types:*
 ```
     public class PrimaryKeyTableA
     {
@@ -81,6 +83,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
     }
 ```
 
+*Population:*
 ```
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
