@@ -115,56 +115,56 @@ ManualKeyForeignTable.cs:
 
 Decorator.cs:
 
-	using System;
-	using TestDataFramework;
-	using TestDataFramework.Populator.Interfaces;
-	using Ding;
-	using Dong;
+using System;
+using TestDataFramework;
+using TestDataFramework.Populator.Interfaces;
+using Ding;
+using Dong;
 
-        namespace TestModel
-        {
-          public class Decorator
-          {
-             public static void Decorate(IPopulator populator)
-             {
-	        populator.DecorateType<ManualKeyPrimaryTable>()
+namespace TestModel
+{
+   public class Decorator
+   {
+      public static void Decorate(IPopulator populator)
+      {
+        populator.DecorateType<ManualKeyPrimaryTable>()
 
-		// Catalogue, schema and table name.
-		// There are overloads with fewer parameters.
-		.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
-				"ManualKeyPrimaryTable"))
+        // Catalogue, schema and table name.
+	// There are overloads with fewer parameters.
+	.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+			"ManualKeyPrimaryTable"))
 
-		.AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
+	.AddAttributeToMember(m => m.Key1, new StringLengthAttribute(20))
 
-		.AddAttributeToMember(m => m.Key1, new
-				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+	.AddAttributeToMember(m => m.Key1, new
+			PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 					
-		.AddAttributeToMember(m => m.Key2, new
-				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+	.AddAttributeToMember(m => m.Key2, new
+			PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 			   
-		.AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
-		.AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
-		.AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
+	.AddAttributeToMember(m => m.AString, new StringLengthAttribute(50))
+	.AddAttributeToMember(m => m.ADecimal, new PrecisionAttribute(2))
+	.AddAttributeToMember(m => m.AFloat, new PrecisionAttribute(3));
 
 
-		populator.DecorateType<ManualKeyForeignTable>()
+	populator.DecorateType<ManualKeyForeignTable>()
 
-		.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
+	.AddAttributeToType(new TableAttribute("TestDataFramework", "dbo",
 				"ManualKeyForeignTable"))
 
-		.AddAttributeToMember(m => m.UserId, new
-				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+	.AddAttributeToMember(m => m.UserId, new
+			PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 					
-		.AddAttributeToMember(m => m.ForeignKey1, new StringLengthAttribute(20))
+	.AddAttributeToMember(m => m.ForeignKey1, new StringLengthAttribute(20))
 			   
-		.AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", 
-				"ManualKeyPrimaryTable", "Key1"))
+	.AddAttributeToMember(m => m.ForeignKey1, new ForeignKeyAttribute("dbo", 
+			"ManualKeyPrimaryTable", "Key1"))
 			   
-		.AddAttributeToMember(m => m.ForeignKey1, new
-				PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
+	.AddAttributeToMember(m => m.ForeignKey1, new
+			PrimaryKeyAttribute(PrimaryKeyAttribute.KeyTypeEnum.Manual))
 			   
-		.AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
-					"ManualKeyPrimaryTable", "Key2"));
+	.AddAttributeToMember(m => m.ForeignKey2, new ForeignKeyAttribute("dbo",
+				"ManualKeyPrimaryTable", "Key2"));
 	}
     }
 }
