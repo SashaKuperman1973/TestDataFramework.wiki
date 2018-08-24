@@ -1,17 +1,3 @@
-*Basic:*
-```
-IEnumerable<Subject> subjectCollection = StaticPopulatorFactory.CreateMemoryPopulator()
-
-    .Add<Subject>(5)
-                
-    .Set(m => m.DeepA.TextA, "Foo")
-
-    .Make();
-
-```
-Instead of explicitly setting list elements, we set subproperties of elements.
-This returns a collection of 5 Subjects. All `Subject.DeepA.TextA` properties are set to "Foo".
-
 *Picking ranges and setting their properties:*
 ```
 Subject subject = StaticPopulatorFactory.CreateMemoryPopulator()
