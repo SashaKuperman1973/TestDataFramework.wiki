@@ -29,10 +29,13 @@ Miscellaneous:
 	
 Primary-Foreign Key and Sql Server (see the related sections for usage):
 
-	// Decorate classes with these TableAttributes
+	// The TableAttribute is used to decorate a class
+
 	public TableAttribute(string catalogueName, string schema, string name)
 	public TableAttribute(string schema, string name)
 	public TableAttribute(string name)
+
+	// These attributes decorate properties
 
 	PrimaryKeyAttribute
 
