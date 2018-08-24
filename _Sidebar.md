@@ -16,4 +16,6 @@
 
 [[DRAFT: Ensure specific values are represented in subproperties of a collection]]
 
+[[DRAFT: Specifying an exclusive range of values to choose from]]
+
 [[DRAFT: Parents and Roots when chaining operations]]
