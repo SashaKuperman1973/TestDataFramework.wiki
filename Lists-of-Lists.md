@@ -43,6 +43,7 @@ IEnumerable<DeepA> result = populator.Add<DeepA>(5)
     .Set(deepCList => deepCList.Skip(4).Take(2).Set(deepC => deepC.DeepString, "II"))
 
     .Set(deepCList => deepCList.Skip(6).SelectListSet(deepC => deepC.DeepDList, 3)
+
         .Set(deepDList => deepDList.Skip(2).Set(deepD => deepD.Integer, 7))
 
     ).Make();
