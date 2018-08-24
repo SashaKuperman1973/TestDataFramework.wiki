@@ -13,3 +13,5 @@
 [[DRAFT: Explicitly presetting collection element properties]]
 
 [[DRAFT: Ensure specific values are represented in a collection]]
+
+[[DRAFT: Ensure specific values are represented in subproperties of a collection]]
