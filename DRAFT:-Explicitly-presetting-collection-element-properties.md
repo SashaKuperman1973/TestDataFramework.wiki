@@ -12,6 +12,8 @@
 ```
 Instances of `AnInteger` for all 10 elements of `DeepBCollection` will be set to 7. All other properties will be set to random values.
 
+**Note: The value to set can be specified as a lambda, as in** `.Set(deepB => deepB.DeepC.AnInteger, () => 7)`
+
 *Default size of a collection*
 ```
     Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
