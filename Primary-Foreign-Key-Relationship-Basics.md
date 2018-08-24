@@ -33,7 +33,7 @@ plus you'll have three (3) elements in "foreignSet" populated with random intege
 
 The relevant members of IPopulator are:
 
-    OperableList<T> Add<T>(int copies, params RecordReference[] primaryRecordReferences);
+    OperableListEx<T> Add<T>(int copies, params RecordReference[] primaryRecordReferences);
 
     RecordReference<T> Add<T>(params RecordReference[] primaryRecordReferences);
 
