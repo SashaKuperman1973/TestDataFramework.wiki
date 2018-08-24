@@ -28,8 +28,8 @@ Miscellaneous:
 Primary-Foreign Key and Sql Server (see the related sections for usage):
 
 	public TableAttribute(string catalogueName, string schema, string name)
-        public TableAttribute(string schema, string name)
-        public TableAttribute(string name)
+	public TableAttribute(string schema, string name)
+	public TableAttribute(string name)
 
 	PrimaryKeyAttribute
 
