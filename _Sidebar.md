@@ -8,6 +8,8 @@
 
 [[DRAFT: Supported types]]
 
+[[Primary and Foreign Key Relationship Basics]]
+
 ## Collections
 
 [[DRAFT: Explicitly presetting collection element properties]]
