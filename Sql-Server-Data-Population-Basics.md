@@ -1,4 +1,4 @@
-A simple example, a primary record and two foreign key records:
+*A simple example, a primary record and two foreign key records:*
 ```
 	[Table("MyCatalogue", "dbo", "Primary")]
 	public class PrimaryKeyTable
