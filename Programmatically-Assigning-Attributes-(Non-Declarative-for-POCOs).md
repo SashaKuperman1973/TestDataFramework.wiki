@@ -122,7 +122,7 @@ Decorator.cs:
 	using Dong;
 
 	namespace TestModel
-        {
+     {
           public class Decorator
           {
              public static void Decorate(IPopulator populator)
