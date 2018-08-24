@@ -80,6 +80,8 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
       public int SomeData { get; set; }
     }
 
+
+
 	IPopulator populator = this.factory.CreateMemoryPopulator();
 
 	OperableListEx<PrimaryKeyTableA> primaryA = populator.Add<PrimaryKeyTableA>(2);
@@ -90,6 +92,8 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
 	OperableListEx<ForeignKeyTable> foreignB = populator.Add<ForeignKeyTable>(2);
 
+
+
 	foreignB.ToList().ForEach(foreign => foreign.AddPrimaryRecordReference(
                                                primaryA[1], primaryB[1]));
 
@@ -98,6 +102,7 @@ See [Sql Server Data Population Basics](https://github.com/SashaKuperman1973/Tes
 
 	OperableListEx<ForeignKeyTable> foreignD = populator.Add<ForeignKeyTable>(2, 
                                                    primaryA[1], primaryB[0]);
+
 
 	populator.Bind();
 ```
