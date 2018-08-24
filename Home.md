@@ -28,4 +28,4 @@ The above examples use the in-memory populator.
 
 **DON'T use the Make() or MakeAndBind() methods with the SQL Server populator unless you know what you are doing. They will write to the database immediately. See the section on database population for usage.**
 
-Foreign/primary key relationships can be specified. Currently only SQL Server database is supported.
+Foreign/primary key relationships can be specified. Currently only SQL Server database is supported, in addition to the in-memory populator.
