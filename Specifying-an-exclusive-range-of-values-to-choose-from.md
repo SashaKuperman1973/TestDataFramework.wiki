@@ -10,4 +10,4 @@ ExclusiveRange subject = StaticPopulatorFactory.CreateMemoryPopulator().Add<Excl
     .Make();
 ```
 
-Generated values will be one of the values given in the set. A Lambda can be used as in the third example.
+The generated value of the given property will be one of the values given in the set. A Lambda can be used as in the third example.
