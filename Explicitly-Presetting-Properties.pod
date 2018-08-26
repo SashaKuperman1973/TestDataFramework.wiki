@@ -25,3 +25,4 @@ Subject aSubject = StaticPopulatorFactory.CreateMemoryPopulator()
 
     .Add<Subject>().Set(subject => subject.DeepA.Text, () => "Hello").Make();
 ```
+Most methods that take an explicit value have overloads that take a lambda or lambdas.
