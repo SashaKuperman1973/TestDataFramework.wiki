@@ -43,7 +43,8 @@ IEnumerable<DeepA> result = populator.Add<DeepA>(5)
 
     .Set(deepCList => deepCList.Skip(4).Take(2).Set(deepC => deepC.DeepString, "II"))
 
-    .Set(deepCList => deepCList.Skip(6).SelectListSet(deepC => deepC.DeepDList, 3)  // Line of interest here
+    // Line of interest here
+    .Set(deepCList => deepCList.Skip(6).SelectListSet(deepC => deepC.DeepDList, 3)
 
         .Set(deepDList => deepDList.Skip(2).Set(deepD => deepD.Integer, 7))
 
@@ -64,4 +65,4 @@ The last of 3 `DeepD` elements on each of the two `deepC.DeepDList`s have their 
 
 Two calls to `ParentList` takes the context back to the 5 element `DeepA` list. The first `ParentList` call would only take you back to the two-element list requested at the initial `Skip..Take` clause. Calling `
 
-**Note**: It is not currently possible to call `SelectListSet` directly on an object created with `SelectListSet` to get a third dimension. You can however call `SelectListSet` within a lambda expression of a `Set` method as shown in the last outer `Set` call above.
+**Note**: It is not currently possible to call `SelectListSet` directly on an object created with `SelectListSet` to get a third dimension. You can however call `SelectListSet` within a lambda expression of a `Set` method as shown at the comment "Line of Interest" above.
