@@ -19,3 +19,7 @@ Lambda parameter 'type' here will equal typeof(MyClass).
 You can also map an interface to a concrete type using `Extend`, for example:<br/>
 
 `populator.Extend(typeof(IService), type => new Service());`
+
+Or even:<br/>
+
+`populator.Extend(typeof(IService), type => populator.Make<Service>());`
