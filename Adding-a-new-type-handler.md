@@ -1,6 +1,6 @@
 Example:
 
-    class MyClass
+    public class MyClass
     {
         private IDependency dependency;
 
