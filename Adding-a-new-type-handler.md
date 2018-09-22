@@ -23,3 +23,5 @@ You can also map an interface to a concrete type using `Extend`, for example:<br
 Or even:<br/>
 
 `populator.Extend(typeof(IService), type => populator.Make<Service>());`
+
+(In this case make sure both populators are the same instance.)
